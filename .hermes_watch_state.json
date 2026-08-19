@@ -1,0 +1,1302 @@
+{
+  "model_health": {
+    "paths": {
+      "system_dna.json": {
+        "mtime": 1779591255.2435033,
+        "size": 28654,
+        "hash": "858e65a3ab14113286d91b5b35617a33"
+      }
+    },
+    "last_check": 1783714540.296406
+  },
+  "live_health": {
+    "paths": {
+      "logs/live_health.json": {
+        "mtime": 1780456915.1225975,
+        "size": 19189,
+        "hash": "a590c8275545ce4caeb9407f7caba87c"
+      }
+    },
+    "last_check": 1783714540.299575
+  },
+  "active_context": {
+    "paths": {
+      "brain_details/07_ACTIVE_CONTEXT.md": {
+        "mtime": 1779931528.6142945,
+        "size": 53900,
+        "hash": "fd0bf2d847f967f0f3ae4f2b57e91d9c"
+      }
+    },
+    "last_check": 1783714540.300395
+  },
+  "important_findings": {
+    "paths": {
+      "brain_details/IMPORTANT_FINDINGS.md": {
+        "mtime": 1779936746.1888514,
+        "size": 1644943,
+        "hash": "2f59e0efeee455d370119c5879745321"
+      }
+    },
+    "last_check": 1783714540.3057878
+  },
+  "training_manifests": {
+    "paths": {
+      "models/operator_clean_ce_demand_bounce_specialist_v1/manifest.json": {
+        "mtime": 1777006928.0,
+        "size": 38857,
+        "hash": ""
+      },
+      "models/operator_clean_ce_demand_bounce_specialist_v2_refresh_20260424/manifest.json": {
+        "mtime": 1777011835.0,
+        "size": 39226,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1/manifest.json": {
+        "mtime": 1779845662.3614004,
+        "size": 34888,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_hybrid_full/manifest.json": {
+        "mtime": 1779634332.5509658,
+        "size": 21810,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_hybrid_idx_incremental_dart_lr03084_20260526/manifest.json": {
+        "mtime": 1779807716.123947,
+        "size": 35237,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_hybrid_idx_incremental_lr003_20260526/manifest.json": {
+        "mtime": 1779807616.5547278,
+        "size": 34891,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_hybrid_idx_incremental_lr023_20260526/manifest.json": {
+        "mtime": 1779807626.294909,
+        "size": 34888,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_legacy_full/manifest.json": {
+        "mtime": 1779632172.1450224,
+        "size": 20993,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_smoke/manifest.json": {
+        "mtime": 1779630738.4649153,
+        "size": 20152,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_underlying_full/manifest.json": {
+        "mtime": 1779632226.3298025,
+        "size": 20514,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v1_underlying_full_run2/manifest.json": {
+        "mtime": 1779633019.499958,
+        "size": 20528,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v2_mech_20260418_idx_30d/manifest.json": {
+        "mtime": 1776531917.0,
+        "size": 9744,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v3_exact_contract_20260420_idx_30d/manifest.json": {
+        "mtime": 1776686487.0,
+        "size": 20114,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v4_mtf_89_20260421_idx_30d/manifest.json": {
+        "mtime": 1776733325.0,
+        "size": 25677,
+        "hash": ""
+      },
+      "models/operator_clean_hybrid_v4b_mtf_89_20260421_idx_30d_parity/manifest.json": {
+        "mtime": 1776735120.0,
+        "size": 25814,
+        "hash": ""
+      },
+      "models/operator_clean_pe_breakdown_pressure_specialist_v1_refresh_20260424/manifest.json": {
+        "mtime": 1777047012.0,
+        "size": 39378,
+        "hash": ""
+      }
+    },
+    "last_check": 1783714540.320412
+  },
+  "error_logs": {
+    "paths": {
+      "logs/all_model_feature_prune_eod.log": {
+        "mtime": 1772533776.0,
+        "size": 66009,
+        "hash": ""
+      },
+      "logs/all_model_feature_prune_intraday.log": {
+        "mtime": 1772533562.0,
+        "size": 65802,
+        "hash": ""
+      },
+      "logs/all_model_feed_quality_eod.log": {
+        "mtime": 1772534440.0,
+        "size": 19446,
+        "hash": ""
+      },
+      "logs/all_model_feed_quality_intraday.log": {
+        "mtime": 1772534356.0,
+        "size": 19539,
+        "hash": ""
+      },
+      "logs/bgtest.log": {
+        "mtime": 1772907737.0,
+        "size": 6,
+        "hash": ""
+      },
+      "logs/complete_backfill_360d_20260310_165637.log": {
+        "mtime": 1773141998.0,
+        "size": 770,
+        "hash": ""
+      },
+      "logs/complete_backfill_360d_20260310_165831.log": {
+        "mtime": 1773142111.0,
+        "size": 487,
+        "hash": ""
+      },
+      "logs/complete_backfill_360d_20260310_230928.log": {
+        "mtime": 1773164368.0,
+        "size": 752,
+        "hash": ""
+      },
+      "logs/complete_backfill_360d_20260310_231301.log": {
+        "mtime": 1773164581.0,
+        "size": 487,
+        "hash": ""
+      },
+      "logs/evening_shadow_panel_prep_20260310_161257.log": {
+        "mtime": 1773139377.0,
+        "size": 1021,
+        "hash": ""
+      },
+      "logs/evening_shadow_panel_prep_20260403_211751.log": {
+        "mtime": 1775231375.0,
+        "size": 152330,
+        "hash": ""
+      },
+      "logs/feed_recon_aug_eod_run.log": {
+        "mtime": 1772545022.0,
+        "size": 19145,
+        "hash": ""
+      },
+      "logs/feed_recon_aug_intraday_run.log": {
+        "mtime": 1772544844.0,
+        "size": 19240,
+        "hash": ""
+      },
+      "logs/feed_recon_baseline_eod_run.log": {
+        "mtime": 1772544914.0,
+        "size": 19051,
+        "hash": ""
+      },
+      "logs/feed_recon_baseline_intraday_run.log": {
+        "mtime": 1772544833.0,
+        "size": 19144,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260515_213600.log": {
+        "mtime": 1778861160.0,
+        "size": 3661,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260515_213959.log": {
+        "mtime": 1778862853.0,
+        "size": 73238,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260515_222041.log": {
+        "mtime": 1778864453.0,
+        "size": 53854,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_032715.log": {
+        "mtime": 1779055035.0,
+        "size": 4396,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_032737.log": {
+        "mtime": 1779055057.0,
+        "size": 4396,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_034348.log": {
+        "mtime": 1779056034.0,
+        "size": 7845,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_034420.log": {
+        "mtime": 1779057436.0,
+        "size": 203490,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_084010.log": {
+        "mtime": 1779073835.0,
+        "size": 4097,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260518_084508.log": {
+        "mtime": 1779075326.0,
+        "size": 177235,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260519_065018.log": {
+        "mtime": 1779155022.0,
+        "size": 227154,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260520_080604.log": {
+        "mtime": 1779245947.0,
+        "size": 243831,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260520_215141.log": {
+        "mtime": 1779295526.0,
+        "size": 252823,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260522_065142.log": {
+        "mtime": 1779414281.0,
+        "size": 240948,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260527_084509.log": {
+        "mtime": 1779851733.232575,
+        "size": 14316,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260527_085321.log": {
+        "mtime": 1779853265.1010778,
+        "size": 221544,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_20260602_085647.log": {
+        "mtime": 1780372158.2487574,
+        "size": 236886,
+        "hash": ""
+      },
+      "logs/full_data_backfill_fresh_desk_latest.log": {
+        "mtime": 1779155022.0,
+        "size": 227154,
+        "hash": ""
+      },
+      "logs/full_data_backfill_quarantine_20260602_085647.log": {
+        "mtime": 1780372144.9090302,
+        "size": 11799,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260518_034420.log": {
+        "mtime": 1779057436.0,
+        "size": 2430,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260518_084010.log": {
+        "mtime": 1779073835.0,
+        "size": 2418,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260518_084508.log": {
+        "mtime": 1779075326.0,
+        "size": 2418,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260519_065018.log": {
+        "mtime": 1779155022.0,
+        "size": 2775,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260520_080604.log": {
+        "mtime": 1779245827.0,
+        "size": 2989,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260520_215141.log": {
+        "mtime": 1779295405.0,
+        "size": 2960,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260522_065142.log": {
+        "mtime": 1779414165.0,
+        "size": 2930,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260527_085321.log": {
+        "mtime": 1779853149.0358286,
+        "size": 2586,
+        "hash": ""
+      },
+      "logs/full_data_backfill_readiness_20260602_085647.log": {
+        "mtime": 1780372158.248743,
+        "size": 2938,
+        "hash": ""
+      },
+      "logs/live_gateway_8900_20260311_103326.log": {
+        "mtime": 1773205406.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/live_gateway_8900_20260311_103713.log": {
+        "mtime": 1773205633.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/live_gateway_8900_20260311_103736.log": {
+        "mtime": 1773205656.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/live_gateway_8900_20260311_103807.log": {
+        "mtime": 1773205687.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/live_gateway_8900_20260311_103832.log": {
+        "mtime": 1773205712.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_013116.log": {
+        "mtime": 1773345676.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_013151.log": {
+        "mtime": 1773345781.0,
+        "size": 45881,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_075831.log": {
+        "mtime": 1773368937.0,
+        "size": 22898,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_123716.log": {
+        "mtime": 1773385636.0,
+        "size": 1237,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_125041.log": {
+        "mtime": 1773386488.0,
+        "size": 25649,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_131900.log": {
+        "mtime": 1773388151.0,
+        "size": 13614,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260313_132425.log": {
+        "mtime": 1773388472.0,
+        "size": 3726,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260316_090659.log": {
+        "mtime": 1773632220.0,
+        "size": 1554,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260316_092852.log": {
+        "mtime": 1773633540.0,
+        "size": 3660,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260316_120006.log": {
+        "mtime": 1773642621.0,
+        "size": 3660,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260316_142137.log": {
+        "mtime": 1773651282.0,
+        "size": 4766,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260317_094732.log": {
+        "mtime": 1773721062.0,
+        "size": 3659,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260401_101331.log": {
+        "mtime": 1775018617.0,
+        "size": 3622,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260401_131514.log": {
+        "mtime": 1775029519.0,
+        "size": 3621,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260401_142830.log": {
+        "mtime": 1775033927.0,
+        "size": 3622,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260409_113826.log": {
+        "mtime": 1775714915.0,
+        "size": 3619,
+        "hash": ""
+      },
+      "logs/morning_live_sop_20260413_090617.log": {
+        "mtime": 1776051381.0,
+        "size": 3664,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_074650.log": {
+        "mtime": 1775441811.0,
+        "size": 1415,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_075518.log": {
+        "mtime": 1775442355.0,
+        "size": 5506,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_075846.log": {
+        "mtime": 1775442526.0,
+        "size": 1237,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_080323.log": {
+        "mtime": 1775442804.0,
+        "size": 1474,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_081728.log": {
+        "mtime": 1775443648.0,
+        "size": 2633,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_084219.log": {
+        "mtime": 1775446199.0,
+        "size": 4734,
+        "hash": ""
+      },
+      "logs/morning_ready_20260406_180626.log": {
+        "mtime": 1775478987.0,
+        "size": 1584,
+        "hash": ""
+      },
+      "logs/morning_ready_20260407_081128.log": {
+        "mtime": 1775529716.0,
+        "size": 3583,
+        "hash": ""
+      },
+      "logs/morning_ready_20260407_171327.log": {
+        "mtime": 1775562208.0,
+        "size": 1618,
+        "hash": ""
+      },
+      "logs/morning_ready_20260407_171406.log": {
+        "mtime": 1775562246.0,
+        "size": 1549,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_075952.log": {
+        "mtime": 1775615499.0,
+        "size": 1877,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_082241.log": {
+        "mtime": 1775616791.0,
+        "size": 3584,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_084330.log": {
+        "mtime": 1775618046.0,
+        "size": 3583,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_090156.log": {
+        "mtime": 1775619153.0,
+        "size": 5744,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_091054.log": {
+        "mtime": 1775619693.0,
+        "size": 5781,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_094126.log": {
+        "mtime": 1775621568.0,
+        "size": 4683,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_232152.log": {
+        "mtime": 1775670991.0,
+        "size": 6610,
+        "hash": ""
+      },
+      "logs/morning_ready_20260408_232331.log": {
+        "mtime": 1775670849.0,
+        "size": 5787,
+        "hash": ""
+      },
+      "logs/morning_ready_20260409_073215.log": {
+        "mtime": 1775700165.0,
+        "size": 3583,
+        "hash": ""
+      },
+      "logs/morning_ready_20260410_082516.log": {
+        "mtime": 1775789746.0,
+        "size": 3391,
+        "hash": ""
+      },
+      "logs/morning_ready_20260410_090027.log": {
+        "mtime": 1775792718.0,
+        "size": 12790,
+        "hash": ""
+      },
+      "logs/morning_ready_20260413_090718.log": {
+        "mtime": 1776051906.0,
+        "size": 10059,
+        "hash": ""
+      },
+      "logs/morning_ready_20260416_085922.log": {
+        "mtime": 1776310191.0,
+        "size": 3584,
+        "hash": ""
+      },
+      "logs/morning_ready_20260417_083436.log": {
+        "mtime": 1776395103.0,
+        "size": 3588,
+        "hash": ""
+      },
+      "logs/morning_ready_20260428_090644.log": {
+        "mtime": 1777347911.0,
+        "size": 7613,
+        "hash": ""
+      },
+      "logs/morning_ready_20260501_085545.log": {
+        "mtime": 1777605945.0,
+        "size": 445,
+        "hash": ""
+      },
+      "logs/morning_ready_latest.log": {
+        "mtime": 1777605945.0,
+        "size": 445,
+        "hash": ""
+      },
+      "logs/postclose_accuracy_pending_20260313_160806.log": {
+        "mtime": 1773398288.0,
+        "size": 14824,
+        "hash": ""
+      },
+      "logs/postclose_accuracy_pending_20260403_154646.log": {
+        "mtime": 1775211408.0,
+        "size": 19974,
+        "hash": ""
+      },
+      "logs/preopen_trace_readonly_20260313_085849.log": {
+        "mtime": 1773372530.0,
+        "size": 2505,
+        "hash": ""
+      },
+      "logs/recent_fresh_desk_backfill_safe_20260528_072608.log": {
+        "mtime": 1779933368.01527,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/recent_fresh_desk_backfill_safe_20260528_072631.log": {
+        "mtime": 1779933391.7157633,
+        "size": 1938,
+        "hash": ""
+      },
+      "logs/recent_fresh_desk_backfill_safe_20260528_072640.log": {
+        "mtime": 1779933400.9735615,
+        "size": 3142,
+        "hash": ""
+      },
+      "logs/recent_fresh_desk_backfill_safe_20260528_072818.log": {
+        "mtime": 1779933498.683094,
+        "size": 3142,
+        "hash": ""
+      },
+      "logs/recent_fresh_desk_backfill_safe_20260528_072915.log": {
+        "mtime": 1779933761.1616437,
+        "size": 43167,
+        "hash": ""
+      },
+      "logs/retrain_20260524.log": {
+        "mtime": 1779624623.2803867,
+        "size": 47882,
+        "hash": ""
+      },
+      "logs/retrain_20260524_v2.log": {
+        "mtime": 1779624699.309397,
+        "size": 65164,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_164150.log": {
+        "mtime": 1773313910.0,
+        "size": 5217,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_164402.log": {
+        "mtime": 1773314042.0,
+        "size": 5315,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_164635.log": {
+        "mtime": 1773314346.0,
+        "size": 85105,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_170055.log": {
+        "mtime": 1773315143.0,
+        "size": 39347,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_170632.log": {
+        "mtime": 1773315393.0,
+        "size": 2734,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_181143.log": {
+        "mtime": 1773319303.0,
+        "size": 1117,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_231232.log": {
+        "mtime": 1773337353.0,
+        "size": 5315,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260312_231233.log": {
+        "mtime": 1773337591.0,
+        "size": 129400,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260313_180643.log": {
+        "mtime": 1773405404.0,
+        "size": 4468,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260313_180655.log": {
+        "mtime": 1773405415.0,
+        "size": 2234,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260314_200138.log": {
+        "mtime": 1773502649.0,
+        "size": 624268,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_213050.log": {
+        "mtime": 1773676850.0,
+        "size": 2234,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_213117.log": {
+        "mtime": 1773676878.0,
+        "size": 1117,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_213118.log": {
+        "mtime": 1773676878.0,
+        "size": 1117,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_213205.log": {
+        "mtime": 1773676926.0,
+        "size": 5315,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_213812.log": {
+        "mtime": 1773677292.0,
+        "size": 1117,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_214042.log": {
+        "mtime": 1773677442.0,
+        "size": 1117,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_214117.log": {
+        "mtime": 1773677488.0,
+        "size": 10838,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_215650.log": {
+        "mtime": 1773678410.0,
+        "size": 2234,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_215706.log": {
+        "mtime": 1773678435.0,
+        "size": 16153,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_215832.log": {
+        "mtime": 1773678516.0,
+        "size": 12496,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_215930.log": {
+        "mtime": 1773683242.0,
+        "size": 510480,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260316_223229.log": {
+        "mtime": 1773680549.0,
+        "size": 7829,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_203751.log": {
+        "mtime": 1773760072.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_203752.log": {
+        "mtime": 1773760072.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_203838.log": {
+        "mtime": 1773760119.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_203839.log": {
+        "mtime": 1773760119.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_203917.log": {
+        "mtime": 1773760157.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_204040.log": {
+        "mtime": 1773760241.0,
+        "size": 7829,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_204041.log": {
+        "mtime": 1773760546.0,
+        "size": 56427,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260317_235629.log": {
+        "mtime": 1773802437.0,
+        "size": 56521,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260318_204509.log": {
+        "mtime": 1773846909.0,
+        "size": 2628,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260318_204724.log": {
+        "mtime": 1773847045.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260318_204725.log": {
+        "mtime": 1773847045.0,
+        "size": 1314,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260318_211815.log": {
+        "mtime": 1773848896.0,
+        "size": 7829,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260318_211816.log": {
+        "mtime": 1773850211.0,
+        "size": 59286,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260319_224720.log": {
+        "mtime": 1773940640.0,
+        "size": 7829,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260319_224721.log": {
+        "mtime": 1773942301.0,
+        "size": 59148,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260322_183742.log": {
+        "mtime": 1774188431.0,
+        "size": 33149,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260324_072745.log": {
+        "mtime": 1774317748.0,
+        "size": 51090,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260324_080411.log": {
+        "mtime": 1774319651.0,
+        "size": 1717,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260324_081024.log": {
+        "mtime": 1774321115.0,
+        "size": 240556,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260325_073553.log": {
+        "mtime": 1774404368.0,
+        "size": 21875,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260325_073919.log": {
+        "mtime": 1774404862.0,
+        "size": 51086,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260325_075749.log": {
+        "mtime": 1774405669.0,
+        "size": 1716,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260325_082352.log": {
+        "mtime": 1774408544.0,
+        "size": 190583,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260326_184153.log": {
+        "mtime": 1774531034.0,
+        "size": 51039,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260328_224256.log": {
+        "mtime": 1774717976.0,
+        "size": 1546,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260328_224424.log": {
+        "mtime": 1774718412.0,
+        "size": 50121,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260401_072640.log": {
+        "mtime": 1775011697.0,
+        "size": 49043,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260401_081924.log": {
+        "mtime": 1775011925.0,
+        "size": 38148,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260401_225029.log": {
+        "mtime": 1775064283.0,
+        "size": 52326,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260401_225753.log": {
+        "mtime": 1775064493.0,
+        "size": 30481,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260403_212436.log": {
+        "mtime": 1775231886.0,
+        "size": 21829,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260407_080825.log": {
+        "mtime": 1775529653.0,
+        "size": 35700,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_073653.log": {
+        "mtime": 1775614014.0,
+        "size": 1621,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_073741.log": {
+        "mtime": 1775614147.0,
+        "size": 34184,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_211506.log": {
+        "mtime": 1775663106.0,
+        "size": 2858,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_211714.log": {
+        "mtime": 1775663234.0,
+        "size": 1736,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_211809.log": {
+        "mtime": 1775663289.0,
+        "size": 2858,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_231135.log": {
+        "mtime": 1775670095.0,
+        "size": 1620,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_231207.log": {
+        "mtime": 1775670127.0,
+        "size": 1429,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_231220.log": {
+        "mtime": 1775670140.0,
+        "size": 1429,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_231945.log": {
+        "mtime": 1775670585.0,
+        "size": 1429,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260408_232127.log": {
+        "mtime": 1775670690.0,
+        "size": 14985,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260409_072942.log": {
+        "mtime": 1775700109.0,
+        "size": 34288,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_210548.log": {
+        "mtime": 1775835348.0,
+        "size": 2858,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_210611.log": {
+        "mtime": 1775835371.0,
+        "size": 2858,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_210824.log": {
+        "mtime": 1775835808.0,
+        "size": 52469,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_212222.log": {
+        "mtime": 1775836342.0,
+        "size": 7953,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_212254.log": {
+        "mtime": 1775836374.0,
+        "size": 7953,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260410_212743.log": {
+        "mtime": 1775837242.0,
+        "size": 80558,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260413_090644.log": {
+        "mtime": 1776051404.0,
+        "size": 4199,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260413_090652.log": {
+        "mtime": 1776051412.0,
+        "size": 4199,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260413_224201.log": {
+        "mtime": 1776100329.0,
+        "size": 1540,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260413_224245.log": {
+        "mtime": 1776100369.0,
+        "size": 15652,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260413_224307.log": {
+        "mtime": 1776104818.0,
+        "size": 48797,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260416_084422.log": {
+        "mtime": 1776309488.0,
+        "size": 40445,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260417_001100.log": {
+        "mtime": 1776365134.0,
+        "size": 27790,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260418_124221.log": {
+        "mtime": 1776496653.0,
+        "size": 477037,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260428_090136.log": {
+        "mtime": 1777347342.0,
+        "size": 27782,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260429_090312.log": {
+        "mtime": 1777433607.0,
+        "size": 12968,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260429_222857.log": {
+        "mtime": 1777482114.0,
+        "size": 33292,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260501_083836.log": {
+        "mtime": 1777605068.0,
+        "size": 33142,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_20260528_072915.log": {
+        "mtime": 1779933761.1616387,
+        "size": 42354,
+        "hash": ""
+      },
+      "logs/safe_recent_shadow_live_backfill_manual_20260325_082308.log": {
+        "mtime": 1774407188.0,
+        "size": 0,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260304.log": {
+        "mtime": 1772635603.0,
+        "size": 79347,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260305.log": {
+        "mtime": 1772725525.0,
+        "size": 27989,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260309.log": {
+        "mtime": 1773080050.0,
+        "size": 24935,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260316.log": {
+        "mtime": 1773631758.0,
+        "size": 869,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260409.log": {
+        "mtime": 1775755178.0,
+        "size": 24937,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260416.log": {
+        "mtime": 1776359011.0,
+        "size": 27754,
+        "hash": ""
+      },
+      "logs/sameday_sync_20260418.log": {
+        "mtime": 1776499064.0,
+        "size": 26283,
+        "hash": ""
+      },
+      "logs/shadow_replay_once_20260307_2312.log": {
+        "mtime": 1772905325.0,
+        "size": 83815,
+        "hash": ""
+      },
+      "logs/smoke_eod_baseline_current.log": {
+        "mtime": 1772528272.0,
+        "size": 17573,
+        "hash": ""
+      },
+      "logs/smoke_eod_baseline_vixcmp.log": {
+        "mtime": 1772531623.0,
+        "size": 16503,
+        "hash": ""
+      },
+      "logs/smoke_eod_gap.log": {
+        "mtime": 1772464659.0,
+        "size": 18038,
+        "hash": ""
+      },
+      "logs/smoke_eod_gap_current.log": {
+        "mtime": 1772528356.0,
+        "size": 17885,
+        "hash": ""
+      },
+      "logs/smoke_eod_gapavail_livecmp.log": {
+        "mtime": 1772532725.0,
+        "size": 16982,
+        "hash": ""
+      },
+      "logs/smoke_eod_gaponly_vixcmp.log": {
+        "mtime": 1772531707.0,
+        "size": 16814,
+        "hash": ""
+      },
+      "logs/smoke_eod_gapvix_vixcmp.log": {
+        "mtime": 1772531767.0,
+        "size": 16789,
+        "hash": ""
+      },
+      "logs/smoke_eod_nogap.log": {
+        "mtime": 1772464599.0,
+        "size": 17571,
+        "hash": ""
+      },
+      "logs/smoke_intraday_baseline_calc.log": {
+        "mtime": 1772541739.0,
+        "size": 18489,
+        "hash": ""
+      },
+      "logs/smoke_intraday_baseline_current.log": {
+        "mtime": 1772528217.0,
+        "size": 18047,
+        "hash": ""
+      },
+      "logs/smoke_intraday_baseline_react.log": {
+        "mtime": 1772542952.0,
+        "size": 18489,
+        "hash": ""
+      },
+      "logs/smoke_intraday_baseline_react_seq.log": {
+        "mtime": 1772542990.0,
+        "size": 18315,
+        "hash": ""
+      },
+      "logs/smoke_intraday_baseline_vixcmp.log": {
+        "mtime": 1772531536.0,
+        "size": 16960,
+        "hash": ""
+      },
+      "logs/smoke_intraday_calc_react.log": {
+        "mtime": 1772542952.0,
+        "size": 18684,
+        "hash": ""
+      },
+      "logs/smoke_intraday_calc_react_seq.log": {
+        "mtime": 1772543002.0,
+        "size": 18510,
+        "hash": ""
+      },
+      "logs/smoke_intraday_calculus.log": {
+        "mtime": 1772541828.0,
+        "size": 18510,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gap.log": {
+        "mtime": 1772464076.0,
+        "size": 18151,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gap_current.log": {
+        "mtime": 1772528221.0,
+        "size": 18149,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gap_react.log": {
+        "mtime": 1772542952.0,
+        "size": 18417,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gap_react_seq.log": {
+        "mtime": 1772542996.0,
+        "size": 18417,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gap_vix_test.log": {
+        "mtime": 1772531512.0,
+        "size": 17246,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gapavail_livecmp.log": {
+        "mtime": 1772532633.0,
+        "size": 17685,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gapcalc_react.log": {
+        "mtime": 1772542952.0,
+        "size": 18788,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gapcalc_react_seq.log": {
+        "mtime": 1772543007.0,
+        "size": 18614,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gaponly_vixcmp.log": {
+        "mtime": 1772531547.0,
+        "size": 17061,
+        "hash": ""
+      },
+      "logs/smoke_intraday_gapvix_vixcmp.log": {
+        "mtime": 1772531563.0,
+        "size": 17246,
+        "hash": ""
+      },
+      "logs/smoke_intraday_nogap.log": {
+        "mtime": 1772464065.0,
+        "size": 18049,
+        "hash": ""
+      },
+      "logs/stress_full24.log": {
+        "mtime": 1772447877.0,
+        "size": 15346,
+        "hash": ""
+      },
+      "logs/stress_idx4.log": {
+        "mtime": 1772447177.0,
+        "size": 15253,
+        "hash": ""
+      },
+      "logs/stress_mix10.log": {
+        "mtime": 1772447392.0,
+        "size": 15940,
+        "hash": ""
+      },
+      "logs/stress_mix16.log": {
+        "mtime": 1772447625.0,
+        "size": 15781,
+        "hash": ""
+      },
+      "logs/temp_mstock_restore_worker.log": {
+        "mtime": 1772907488.0,
+        "size": 162,
+        "hash": ""
+      },
+      "logs/upstox_verify_after_duckdb144.log": {
+        "mtime": 1772340437.0,
+        "size": 9009,
+        "hash": ""
+      }
+    },
+    "last_check": 1783714540.5112479
+  },
+  "trade_ledger": {
+    "paths": {
+      "data/live_trade_log.jsonl": {
+        "mtime": 1780391411.5376713,
+        "size": 320322,
+        "hash": "d45cdd5810cb3c66dc31ab35f6d493ef"
+      }
+    },
+    "last_check": 1783714540.5134678
+  },
+  "config_changes": {
+    "paths": {
+      "settings.py": {
+        "mtime": 1774699021.0,
+        "size": 38649,
+        "hash": "efcdfadb91a5253292b5b559cc2cfa51"
+      },
+      "live_gateway.py": {
+        "mtime": 1779935572.755907,
+        "size": 2233970,
+        "hash": "e0ec0751ed2217bf5df7109567a53b78"
+      },
+      "data/live_gateway_config.json": {
+        "mtime": 1780370698.66306,
+        "size": 35420,
+        "hash": "1458532562811b56006c18bf92a68a74"
+      }
+    },
+    "last_check": 1783714540.521636
+  }
+}

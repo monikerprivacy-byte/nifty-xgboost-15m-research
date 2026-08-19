@@ -1,0 +1,38 @@
+{
+  "segment": "INTRADAY_INDEX_15M",
+  "source": "INTRADAY",
+  "created_at": "2026-03-06T12:20:00+05:30",
+  "segment_thresholds": {
+    "direction": 0.3900000751018524,
+    "spike": 0.4099997878074646
+  },
+  "heads": {
+    "direction": "models/ultra_hybrid_shadow/intraday_index_15m_micro_alpha/direction_model.json",
+    "spike": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/spike_model.json",
+    "gain": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/gain_model.json",
+    "stop": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/stop_model.json"
+  },
+  "head_feature_columns": {
+    "direction": "models/ultra_hybrid_shadow/intraday_index_15m_micro_alpha/feature_columns_direction.pkl",
+    "spike": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/feature_columns_spike.pkl",
+    "gain": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/feature_columns_gain.pkl",
+    "stop": "models/ultra_hybrid_shadow/intraday_index_15m_stability_v3/feature_columns_stop.pkl"
+  },
+  "training_context": {
+    "schema_version": "v1",
+    "run_id": "shadow_hybrid_mix_20260306",
+    "run_type": "shadow_hybrid_mix_direction_micro_gainstop_stability",
+    "feature_mode": "direction_old_plus_micro + gainstop_stability_v3",
+    "notes": [
+      "direction_from_micro_alpha_old_plus_micro",
+      "spike_frozen_from_stability_v3",
+      "gain_stop_from_stability_v3_regime_plus_huber",
+      "shadow_only_no_promotion"
+    ]
+  },
+  "evidence_refs": {
+    "micro_alpha": "logs/micro_alpha_integration_intraday_index_20260306_032102.json",
+    "stability_v3": "logs/stability_patch_v3_latest.json",
+    "fair_compare": "logs/hidden_vs_micro_fair_compare_20260306_0321.json"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "profile_name": "shadow_core_eod_4",
+  "profile_type": "research_only_router_proxy",
+  "parent_manifest": "models/ultra_hybrid_research_special/ultra_hybrid_manifest.json",
+  "purpose": "Use the reduced 4-feature previous-day EOD block for index-side buyer proxy compares without pretending a new trained manifest already exists.",
+  "index_eod_features": [
+    "eod_prev_ret_pct",
+    "eod_prev_abs_ret_pct",
+    "eod_prev_range_pct",
+    "eod_prev_rv_ratio"
+  ],
+  "stocks_eod_features": [
+    "eod_prev_ret_pct",
+    "eod_prev_abs_ret_pct",
+    "eod_prev_range_pct",
+    "eod_prev_rv_ratio",
+    "eod_prev_vol_jump_5",
+    "eod_prev_oi_jump_5",
+    "eod_prev_flow_imbalance",
+    "eod_prev_oi_imbalance",
+    "eod_prev_ce_share",
+    "eod_prev_pe_share",
+    "eod_prev_mte_min_near",
+    "eod_prev_mte_min_med"
+  ],
+  "notes": [
+    "Research-only profile, not a production manifest promotion.",
+    "Index lane uses the locked safe core from repeated walk-forward ablation.",
+    "Stocks stay on the default full EOD block because no stock-side promotion was earned."
+  ]
+}

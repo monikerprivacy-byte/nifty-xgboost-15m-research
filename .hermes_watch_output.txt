@@ -1,0 +1,1009 @@
+=== HERMES WATCH: 252 change(s) at 2026-07-11T01:45:40.524098 ===
+[2026-07-11T01:45:40.296400] Model metrics changed - evaluation or retrain detected
+  File: system_dna.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.299571] Live gateway health changed
+  File: logs/live_health.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.300392] Brain active context updated
+  File: brain_details/07_ACTIVE_CONTEXT.md
+  Why: new file tracked
+
+[2026-07-11T01:45:40.305784] New important findings detected
+  File: brain_details/IMPORTANT_FINDINGS.md
+  Why: new file tracked
+
+[2026-07-11T01:45:40.313895] New training run completed
+  File: models/operator_clean_ce_demand_bounce_specialist_v1/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.314425] New training run completed
+  File: models/operator_clean_ce_demand_bounce_specialist_v2_refresh_20260424/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.314901] New training run completed
+  File: models/operator_clean_hybrid_v1/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.315303] New training run completed
+  File: models/operator_clean_hybrid_v1_hybrid_full/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.315887] New training run completed
+  File: models/operator_clean_hybrid_v1_hybrid_idx_incremental_dart_lr03084_20260526/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.316320] New training run completed
+  File: models/operator_clean_hybrid_v1_hybrid_idx_incremental_lr003_20260526/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.316723] New training run completed
+  File: models/operator_clean_hybrid_v1_hybrid_idx_incremental_lr023_20260526/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.317067] New training run completed
+  File: models/operator_clean_hybrid_v1_legacy_full/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.317445] New training run completed
+  File: models/operator_clean_hybrid_v1_smoke/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.317750] New training run completed
+  File: models/operator_clean_hybrid_v1_underlying_full/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.318781] New training run completed
+  File: models/operator_clean_hybrid_v1_underlying_full_run2/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.319085] New training run completed
+  File: models/operator_clean_hybrid_v2_mech_20260418_idx_30d/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.319390] New training run completed
+  File: models/operator_clean_hybrid_v3_exact_contract_20260420_idx_30d/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.319770] New training run completed
+  File: models/operator_clean_hybrid_v4_mtf_89_20260421_idx_30d/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.320114] New training run completed
+  File: models/operator_clean_hybrid_v4b_mtf_89_20260421_idx_30d_parity/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.320410] New training run completed
+  File: models/operator_clean_pe_breakdown_pressure_specialist_v1_refresh_20260424/manifest.json
+  Why: new file tracked
+
+[2026-07-11T01:45:40.433681] New errors detected in logs
+  File: logs/all_model_feature_prune_eod.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.434088] New errors detected in logs
+  File: logs/all_model_feature_prune_intraday.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.434319] New errors detected in logs
+  File: logs/all_model_feed_quality_eod.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.434541] New errors detected in logs
+  File: logs/all_model_feed_quality_intraday.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.434977] New errors detected in logs
+  File: logs/bgtest.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.435407] New errors detected in logs
+  File: logs/complete_backfill_360d_20260310_165637.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.435604] New errors detected in logs
+  File: logs/complete_backfill_360d_20260310_165831.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.435862] New errors detected in logs
+  File: logs/complete_backfill_360d_20260310_230928.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.436121] New errors detected in logs
+  File: logs/complete_backfill_360d_20260310_231301.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.436530] New errors detected in logs
+  File: logs/evening_shadow_panel_prep_20260310_161257.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.437623] New errors detected in logs
+  File: logs/evening_shadow_panel_prep_20260403_211751.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.437947] New errors detected in logs
+  File: logs/feed_recon_aug_eod_run.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.438187] New errors detected in logs
+  File: logs/feed_recon_aug_intraday_run.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.438451] New errors detected in logs
+  File: logs/feed_recon_baseline_eod_run.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.438913] New errors detected in logs
+  File: logs/feed_recon_baseline_intraday_run.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.439384] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260515_213600.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.439782] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260515_213959.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.440149] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260515_222041.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.440424] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_032715.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.440684] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_032737.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.440868] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_034348.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.441622] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_034420.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.441897] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_084010.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.442436] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260518_084508.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.443048] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260519_065018.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.443673] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260520_080604.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.444311] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260520_215141.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.445126] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260522_065142.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.445698] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260527_084509.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.446884] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260527_085321.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.448208] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_20260602_085647.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.448842] New errors detected in logs
+  File: logs/full_data_backfill_fresh_desk_latest.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.449540] New errors detected in logs
+  File: logs/full_data_backfill_quarantine_20260602_085647.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.450084] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260518_034420.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.450422] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260518_084010.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.450623] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260518_084508.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.450812] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260519_065018.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.451070] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260520_080604.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.451240] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260520_215141.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.451414] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260522_065142.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452045] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260527_085321.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452380] New errors detected in logs
+  File: logs/full_data_backfill_readiness_20260602_085647.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452609] New errors detected in logs
+  File: logs/live_gateway_8900_20260311_103326.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452642] New errors detected in logs
+  File: logs/live_gateway_8900_20260311_103713.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452671] New errors detected in logs
+  File: logs/live_gateway_8900_20260311_103736.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452702] New errors detected in logs
+  File: logs/live_gateway_8900_20260311_103807.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.452876] New errors detected in logs
+  File: logs/live_gateway_8900_20260311_103832.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.453219] New errors detected in logs
+  File: logs/morning_live_sop_20260313_013116.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.453637] New errors detected in logs
+  File: logs/morning_live_sop_20260313_013151.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.453862] New errors detected in logs
+  File: logs/morning_live_sop_20260313_075831.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.454035] New errors detected in logs
+  File: logs/morning_live_sop_20260313_123716.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.454265] New errors detected in logs
+  File: logs/morning_live_sop_20260313_125041.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.454472] New errors detected in logs
+  File: logs/morning_live_sop_20260313_131900.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.454789] New errors detected in logs
+  File: logs/morning_live_sop_20260313_132425.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.455274] New errors detected in logs
+  File: logs/morning_live_sop_20260316_090659.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.455461] New errors detected in logs
+  File: logs/morning_live_sop_20260316_092852.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.455629] New errors detected in logs
+  File: logs/morning_live_sop_20260316_120006.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.455887] New errors detected in logs
+  File: logs/morning_live_sop_20260316_142137.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.456053] New errors detected in logs
+  File: logs/morning_live_sop_20260317_094732.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.456317] New errors detected in logs
+  File: logs/morning_live_sop_20260401_101331.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.456539] New errors detected in logs
+  File: logs/morning_live_sop_20260401_131514.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.456715] New errors detected in logs
+  File: logs/morning_live_sop_20260401_142830.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.456893] New errors detected in logs
+  File: logs/morning_live_sop_20260409_113826.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.457072] New errors detected in logs
+  File: logs/morning_live_sop_20260413_090617.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.457234] New errors detected in logs
+  File: logs/morning_ready_20260406_074650.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.457425] New errors detected in logs
+  File: logs/morning_ready_20260406_075518.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.457611] New errors detected in logs
+  File: logs/morning_ready_20260406_075846.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.457796] New errors detected in logs
+  File: logs/morning_ready_20260406_080323.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.458131] New errors detected in logs
+  File: logs/morning_ready_20260406_081728.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.458415] New errors detected in logs
+  File: logs/morning_ready_20260406_084219.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.458684] New errors detected in logs
+  File: logs/morning_ready_20260406_180626.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.458949] New errors detected in logs
+  File: logs/morning_ready_20260407_081128.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.459210] New errors detected in logs
+  File: logs/morning_ready_20260407_171327.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.459478] New errors detected in logs
+  File: logs/morning_ready_20260407_171406.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.459739] New errors detected in logs
+  File: logs/morning_ready_20260408_075952.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.459926] New errors detected in logs
+  File: logs/morning_ready_20260408_082241.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.460195] New errors detected in logs
+  File: logs/morning_ready_20260408_084330.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.460389] New errors detected in logs
+  File: logs/morning_ready_20260408_090156.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.460746] New errors detected in logs
+  File: logs/morning_ready_20260408_091054.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.460937] New errors detected in logs
+  File: logs/morning_ready_20260408_094126.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.461285] New errors detected in logs
+  File: logs/morning_ready_20260408_232152.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.461478] New errors detected in logs
+  File: logs/morning_ready_20260408_232331.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.461748] New errors detected in logs
+  File: logs/morning_ready_20260409_073215.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.461936] New errors detected in logs
+  File: logs/morning_ready_20260410_082516.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.462150] New errors detected in logs
+  File: logs/morning_ready_20260410_090027.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.462501] New errors detected in logs
+  File: logs/morning_ready_20260413_090718.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.462751] New errors detected in logs
+  File: logs/morning_ready_20260416_085922.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.462999] New errors detected in logs
+  File: logs/morning_ready_20260417_083436.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.463269] New errors detected in logs
+  File: logs/morning_ready_20260428_090644.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.463590] New errors detected in logs
+  File: logs/morning_ready_20260501_085545.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.463774] New errors detected in logs
+  File: logs/morning_ready_latest.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.464284] New errors detected in logs
+  File: logs/postclose_accuracy_pending_20260313_160806.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.464638] New errors detected in logs
+  File: logs/postclose_accuracy_pending_20260403_154646.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.464900] New errors detected in logs
+  File: logs/preopen_trace_readonly_20260313_085849.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.465436] New errors detected in logs
+  File: logs/recent_fresh_desk_backfill_safe_20260528_072608.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.465903] New errors detected in logs
+  File: logs/recent_fresh_desk_backfill_safe_20260528_072631.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.466147] New errors detected in logs
+  File: logs/recent_fresh_desk_backfill_safe_20260528_072640.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.466623] New errors detected in logs
+  File: logs/recent_fresh_desk_backfill_safe_20260528_072818.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.467293] New errors detected in logs
+  File: logs/recent_fresh_desk_backfill_safe_20260528_072915.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.468205] New errors detected in logs
+  File: logs/retrain_20260524.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.468877] New errors detected in logs
+  File: logs/retrain_20260524_v2.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.469365] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_164150.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.469635] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_164402.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.470194] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_164635.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.470457] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_170055.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.470639] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_170632.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.470812] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_181143.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.470996] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_231232.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.471541] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260312_231233.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.471811] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260313_180643.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.472130] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260313_180655.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.473603] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260314_200138.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.473923] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_213050.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.474259] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_213117.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.474446] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_213118.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.474632] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_213205.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.474979] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_213812.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.475229] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_214042.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.475637] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_214117.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.475890] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_215650.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.476095] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_215706.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.476296] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_215832.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.477414] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_215930.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.477697] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260316_223229.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.477884] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_203751.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.478417] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_203752.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.478757] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_203838.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.479020] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_203839.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.479474] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_203917.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.479667] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_204040.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.480094] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_204041.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.480445] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260317_235629.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.480773] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260318_204509.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.481129] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260318_204724.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.481311] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260318_204725.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.481576] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260318_211815.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.482228] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260318_211816.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.482421] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260319_224720.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.482781] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260319_224721.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.483210] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260322_183742.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.483516] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260324_072745.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.483717] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260324_080411.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.484347] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260324_081024.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.484592] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260325_073553.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.484925] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260325_073919.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.485253] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260325_075749.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.485992] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260325_082352.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.486315] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260326_184153.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.486878] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260328_224256.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.487441] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260328_224424.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.487768] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260401_072640.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.488113] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260401_081924.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.488452] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260401_225029.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.488695] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260401_225753.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.488950] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260403_212436.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.489272] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260407_080825.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.489456] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_073653.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.489727] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_073741.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.489899] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_211506.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.490233] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_211714.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.490594] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_211809.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.490946] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_231135.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.491135] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_231207.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.491325] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_231220.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.491525] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_231945.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.491751] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260408_232127.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.492233] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260409_072942.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.492437] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_210548.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.492647] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_210611.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.492939] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_210824.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.493231] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_212222.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.493410] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_212254.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.493827] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260410_212743.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.494237] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260413_090644.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.494434] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260413_090652.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.494774] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260413_224201.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.494975] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260413_224245.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.495405] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260413_224307.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.495701] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260416_084422.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.495936] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260417_001100.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.497091] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260418_124221.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.497330] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260428_090136.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.497541] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260429_090312.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.497803] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260429_222857.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.498224] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260501_083836.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.498861] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_20260528_072915.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.498912] New errors detected in logs
+  File: logs/safe_recent_shadow_live_backfill_manual_20260325_082308.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.499407] New errors detected in logs
+  File: logs/sameday_sync_20260304.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.499666] New errors detected in logs
+  File: logs/sameday_sync_20260305.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.499989] New errors detected in logs
+  File: logs/sameday_sync_20260309.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.500353] New errors detected in logs
+  File: logs/sameday_sync_20260316.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.500768] New errors detected in logs
+  File: logs/sameday_sync_20260409.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.501028] New errors detected in logs
+  File: logs/sameday_sync_20260416.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.501289] New errors detected in logs
+  File: logs/sameday_sync_20260418.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.502309] New errors detected in logs
+  File: logs/shadow_replay_once_20260307_2312.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.502676] New errors detected in logs
+  File: logs/smoke_eod_baseline_current.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.503043] New errors detected in logs
+  File: logs/smoke_eod_baseline_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.503463] New errors detected in logs
+  File: logs/smoke_eod_gap.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.503690] New errors detected in logs
+  File: logs/smoke_eod_gap_current.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.503907] New errors detected in logs
+  File: logs/smoke_eod_gapavail_livecmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.504162] New errors detected in logs
+  File: logs/smoke_eod_gaponly_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.504399] New errors detected in logs
+  File: logs/smoke_eod_gapvix_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.504687] New errors detected in logs
+  File: logs/smoke_eod_nogap.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.505066] New errors detected in logs
+  File: logs/smoke_intraday_baseline_calc.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.505299] New errors detected in logs
+  File: logs/smoke_intraday_baseline_current.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.505535] New errors detected in logs
+  File: logs/smoke_intraday_baseline_react.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.505820] New errors detected in logs
+  File: logs/smoke_intraday_baseline_react_seq.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.506083] New errors detected in logs
+  File: logs/smoke_intraday_baseline_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.506303] New errors detected in logs
+  File: logs/smoke_intraday_calc_react.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.506522] New errors detected in logs
+  File: logs/smoke_intraday_calc_react_seq.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.506736] New errors detected in logs
+  File: logs/smoke_intraday_calculus.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.506954] New errors detected in logs
+  File: logs/smoke_intraday_gap.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.507336] New errors detected in logs
+  File: logs/smoke_intraday_gap_current.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.507553] New errors detected in logs
+  File: logs/smoke_intraday_gap_react.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.507777] New errors detected in logs
+  File: logs/smoke_intraday_gap_react_seq.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.507999] New errors detected in logs
+  File: logs/smoke_intraday_gap_vix_test.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.508235] New errors detected in logs
+  File: logs/smoke_intraday_gapavail_livecmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.508525] New errors detected in logs
+  File: logs/smoke_intraday_gapcalc_react.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.508755] New errors detected in logs
+  File: logs/smoke_intraday_gapcalc_react_seq.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.509044] New errors detected in logs
+  File: logs/smoke_intraday_gaponly_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.509428] New errors detected in logs
+  File: logs/smoke_intraday_gapvix_vixcmp.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.509676] New errors detected in logs
+  File: logs/smoke_intraday_nogap.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.510024] New errors detected in logs
+  File: logs/stress_full24.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.510228] New errors detected in logs
+  File: logs/stress_idx4.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.510428] New errors detected in logs
+  File: logs/stress_mix10.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.510647] New errors detected in logs
+  File: logs/stress_mix16.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.510978] New errors detected in logs
+  File: logs/temp_mstock_restore_worker.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.511246] New errors detected in logs
+  File: logs/upstox_verify_after_duckdb144.log
+  Why: new file tracked
+
+[2026-07-11T01:45:40.513467] New trades recorded
+  File: data/live_trade_log.jsonl
+  Why: new file tracked
+
+[2026-07-11T01:45:40.514072] Critical config/code file changed
+  File: settings.py
+  Why: new file tracked
+
+[2026-07-11T01:45:40.520600] Critical config/code file changed
+  File: live_gateway.py
+  Why: new file tracked
+
+[2026-07-11T01:45:40.521631] Critical config/code file changed
+  File: data/live_gateway_config.json
+  Why: new file tracked
+

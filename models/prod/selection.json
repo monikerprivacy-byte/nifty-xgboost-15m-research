@@ -1,0 +1,31 @@
+{
+  "threshold": 0.54,
+  "promoted": [
+    {
+      "bundle": "eod_secondary",
+      "score": 0.5626335062557217,
+      "metric_path": "metrics.direction_balanced_accuracy",
+      "files": [
+        "models/prod/eod_secondary/eod_gain_model.json",
+        "models/prod/eod_secondary/eod_stop_model.json",
+        "models/prod/eod_secondary/eod_direction_model.json",
+        "models/prod/eod_secondary/eod_spike_model.json",
+        "models/prod/eod_secondary/eod_scaler.pkl",
+        "models/prod/eod_secondary/eod_feature_columns.pkl",
+        "models/prod/eod_secondary/xgb_meta_eod.json"
+      ]
+    },
+    {
+      "bundle": "stacking_ensemble",
+      "score": 0.5454545454545454,
+      "metric_path": "holdout_metrics.direction_accuracy",
+      "files": [
+        "models/prod/stacking_ensemble/stack_gain_model.json",
+        "models/prod/stacking_ensemble/stack_stop_model.json",
+        "models/prod/stacking_ensemble/stack_direction_model.json",
+        "models/prod/stacking_ensemble/stack_spike_model.json",
+        "models/prod/stacking_ensemble/xgb_stack_meta.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+syntax = "proto3";
+
+package com.upstox.marketdatafeeder.rpc.proto;
+
+option java_package = "com.upstox.marketdatafeeder.rpc.proto";
+option java_multiple_files = true;
+option java_outer_classname = "MarketDataProto";
+
+import "google/protobuf/timestamp.proto";
+
+service MarketDataStreamerService {
+  rpc StreamData (stream FeedResponse) returns (stream FeedRequest) {}
+}
+
+message LTPC {
+  double ltp = 1;
+  google.protobuf.Timestamp ltt = 2;
+  int64 ltq = 3;
+  double cp = 4;
+}
+
+message Quote {
+  repeated OHLC ohlc = 1;
+  int32 depth = 2;
+  int64 bidQ = 3;
+  int64 askQ = 4;
+  double bidP = 5;
+  double askP = 6;
+  LTPC ltpc = 7;
+  double atp = 8;
+  int64 vtt = 9;
+  double oi = 10;
+  double iv = 11;
+  double tbq = 12;
+  double tsq = 13;
+}
+
+message OptionGreeks {
+  double op = 1;
+  double up = 2;
+  double iv = 3;
+  double delta = 4;
+  double theta = 5;
+  double gamma = 6;
+  double vega = 7;
+  double rho = 8;
+}
+
+message ExtendedFeedDetails {
+  double atp = 1;
+  double cp = 2;
+  int64 vtt = 3;
+  double oi = 4;
+  double changeOi = 5;
+  double lastClose = 6;
+  double tbq = 7;
+  double tsq = 8;
+  int64 close = 9;
+  int64 lc = 10;
+  int64 uc = 11;
+  double yh = 12;
+  double yl = 13;
+  int64 fp = 14;
+  int64 fv = 15;
+  int64 mbpBuy = 16;
+  int64 mbpSell = 17;
+  int64 tv = 18;
+  double dhoi = 19;
+  double dloi = 20;
+  double sp = 21;
+  double poi = 22;
+}
+
+message MarketLevel {
+  repeated Quote bids = 1;
+  repeated Quote asks = 2;
+}
+
+message MarketOHLC {
+  repeated OHLC ohlc = 1;
+}
+
+message OHLC {
+  string interval = 1;
+  double open = 2;
+  double high = 3;
+  double low = 4;
+  double close = 5;
+  int64 volume = 6;
+  google.protobuf.Timestamp ts = 7;
+  int64 vol = 9;
+}
+
+message FirstLevelWithGreeks {
+  MarketOHLC marketOHLC = 1;
+  LTPC ltpc = 2;
+  OptionGreeks optionGreeks = 3;
+  ExtendedFeedDetails eFeedDetails = 4;
+}
+
+message RequestMode {
+  enum Mode {
+    ltpc = 0;
+    full_d5 = 1;
+    option_greeks = 2;
+    full_d30 = 3;
+  }
+}
+
+message Feed {
+  oneof FeedUnion {
+    LTPC ltpc = 1;
+    FirstLevelWithGreeks ff = 2;
+    MarketFullFeed fullFeed = 3;
+  }
+  RequestMode.Mode requestMode = 4;
+}
+
+message MarketFullFeed {
+  MarketOHLC marketOHLC = 1;
+  LTPC ltpc = 2;
+  MarketLevel marketLevel = 3;
+  OptionGreeks optionGreeks = 4;
+  ExtendedFeedDetails eFeedDetails = 5;
+}
+
+message IndexFullFeed {
+  MarketOHLC marketOHLC = 1;
+  LTPC ltpc = 2;
+}
+
+message FeedUnion {
+  oneof FeedUnion {
+    LTPC ltpc = 1;
+    IndexFullFeed indexFF = 2;
+    MarketFullFeed marketFF = 3;
+    FirstLevelWithGreeks firstLevelWithGreeks = 4;
+  }
+}
+
+message FeedResponse {
+  Type type = 1;
+  map<string, Feed> feeds = 2;
+  int64 currentTs = 3;
+
+  enum Type {
+    initial_feed = 0;
+    live_feed = 1;
+    market_info = 2;
+    snapshot = 3;
+  }
+}
+
+message FeedRequest {
+  RequestMode.Mode mode = 1;
+  repeated string instrumentKeys = 2;
+}
+
+message MarketInfo {
+  SegmentStatus segmentStatus = 1;
+}
+
+message SegmentStatus {
+  map<string, string> segmentStatusMap = 1;
+}

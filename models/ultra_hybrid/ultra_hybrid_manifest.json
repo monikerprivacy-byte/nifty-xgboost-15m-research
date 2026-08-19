@@ -1,0 +1,1131 @@
+{
+  "generated_at": "2026-05-24T17:41:00.731347",
+  "target": "next_30m_direction",
+  "notes": [
+    "Retrained 2026-05-24 with LAST_180D profile (training data until May 22)",
+    "Replaced Feb 26 model that was 3 months stale",
+    "New training data covers Mar-May 2026 regime"
+  ],
+  "segments": {
+    "EOD_INDEX": {
+      "best_val_acc": 0.1406761177753544,
+      "best_test_acc": 0.088283378746594,
+      "best_test_bal_acc": 0.5,
+      "threshold": 0.3499999940395355,
+      "params": {
+        "n_estimators": 1080,
+        "learning_rate": 0.0115,
+        "max_depth": 4,
+        "min_child_weight": 11,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "feature_kept": 48,
+      "model": "models/ultra_hybrid/eod_index/direction_model.json",
+      "meta": "models/ultra_hybrid/eod_index/meta.json",
+      "heads": {
+        "gain": "models/ultra_hybrid/eod_index/gain_model.json",
+        "stop": "models/ultra_hybrid/eod_index/stop_model.json",
+        "spike": "models/ultra_hybrid/eod_index/spike_model.json",
+        "direction": "models/ultra_hybrid/eod_index/direction_model.json"
+      },
+      "segment_thresholds": {
+        "direction": 0.3499999940395355,
+        "spike": 0.20000000298023224
+      },
+      "head_metrics": {
+        "gain_rmse": 14.112271308898926,
+        "gain_mae": 9.999224662780762,
+        "stop_rmse": 6.0131354331970215,
+        "stop_mae": 5.202375888824463,
+        "spike_accuracy": 0.05885558583106267,
+        "spike_balanced_accuracy": 0.5,
+        "spike_label_min_return_pct": 1.2,
+        "spike_threshold": 0.20000000298023224,
+        "spike_threshold_objective": "balanced_accuracy",
+        "spike_val_threshold_objective_score": 0.5
+      },
+      "feature_columns": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+      "training_context": {
+        "schema_version": "v1",
+        "run_id": "fresh_retrain_20260526_194715",
+        "run_type": "fresh_retrain",
+        "segment": "EOD_INDEX",
+        "source": "EOD",
+        "feature_mode": "full",
+        "feature_count": 48,
+        "time_col": "date",
+        "data_window": {
+          "raw_start": "2025-03-03 00:00:00",
+          "raw_end": "2026-05-21 00:00:00",
+          "pair_start": "2025-03-10 00:00:00",
+          "pair_end": "2026-05-19 00:00:00"
+        },
+        "split_window": {
+          "train_start": "2025-03-10 00:00:00",
+          "train_end": "2025-11-17 00:00:00",
+          "val_start": "2025-11-17 00:00:00",
+          "val_end": "2026-01-05 00:00:00",
+          "test_start": "2026-01-05 00:00:00",
+          "test_end": "2026-05-19 00:00:00"
+        },
+        "rows": {
+          "raw": 381414,
+          "features": 24202,
+          "pair": 9172,
+          "train": 5503,
+          "val": 1834,
+          "test": 1835
+        },
+        "checks": {
+          "time_order_ok": true,
+          "split_no_overlap": true,
+          "leakage_suspected": false,
+          "leakage_reasons": []
+        },
+        "flags": {
+          "net_issue": false,
+          "eod_only_training": false,
+          "intraday_only_training": false,
+          "mode_mismatch": false,
+          "stale_train_gap": true,
+          "leakage_suspected": false
+        },
+        "quality": {
+          "train_data_age_hours": 187.788,
+          "known_gap_hours": 187.788,
+          "stale_threshold_hours": 168.0,
+          "network_issue_flag": false
+        },
+        "penalty_recommendation": {
+          "suggested_penalty_pct": 1.649,
+          "severity": "low"
+        },
+        "notes": [
+          "full_head_retrain",
+          "train_data_age_gt_168h"
+        ],
+        "env_snapshot": {
+          "duckdb_version": "1.1.3",
+          "python_version": "3.10.11",
+          "platform": "macOS-26.4.1-arm64-arm-64bit"
+        },
+        "created_at": "2026-05-26T19:47:17",
+        "updated_at": "2026-05-26T19:47:17"
+      },
+      "head_feature_columns": {
+        "direction": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+        "spike": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+        "gain": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+        "stop": "models/ultra_hybrid/eod_index/feature_columns.pkl"
+      }
+    },
+    "EOD_STOCKS": {
+      "best_val_acc": 0.28984126984126984,
+      "best_test_acc": 0.22596001269438273,
+      "best_test_bal_acc": 0.5,
+      "threshold": 0.3499999940395355,
+      "params": {
+        "n_estimators": 1620,
+        "learning_rate": 0.016,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.3000000000000003,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "feature_kept": 48,
+      "model": "models/ultra_hybrid/eod_stocks/direction_model.json",
+      "meta": "models/ultra_hybrid/eod_stocks/meta.json",
+      "heads": {
+        "gain": "models/ultra_hybrid/eod_stocks/gain_model.json",
+        "stop": "models/ultra_hybrid/eod_stocks/stop_model.json",
+        "spike": "models/ultra_hybrid/eod_stocks/spike_model.json",
+        "direction": "models/ultra_hybrid/eod_stocks/direction_model.json"
+      },
+      "segment_thresholds": {
+        "direction": 0.3499999940395355,
+        "spike": 0.20000000298023224
+      },
+      "head_metrics": {
+        "gain_rmse": 16.056760787963867,
+        "gain_mae": 11.702116012573242,
+        "stop_rmse": 9.252124786376953,
+        "stop_mae": 7.914738178253174,
+        "spike_accuracy": 0.20342748333862265,
+        "spike_balanced_accuracy": 0.5,
+        "spike_label_min_return_pct": 1.2,
+        "spike_threshold": 0.20000000298023224,
+        "spike_threshold_objective": "balanced_accuracy",
+        "spike_val_threshold_objective_score": 0.5
+      },
+      "feature_columns": "models/ultra_hybrid/eod_stocks/feature_columns.pkl",
+      "training_context": {
+        "schema_version": "v1",
+        "run_id": "fresh_retrain_20260526_194715",
+        "run_type": "fresh_retrain",
+        "segment": "EOD_STOCKS",
+        "source": "EOD",
+        "feature_mode": "full",
+        "feature_count": 48,
+        "time_col": "date",
+        "data_window": {
+          "raw_start": "2025-03-03 00:00:00",
+          "raw_end": "2026-05-21 00:00:00",
+          "pair_start": "2025-03-10 00:00:00",
+          "pair_end": "2026-05-19 00:00:00"
+        },
+        "split_window": {
+          "train_start": "2025-03-10 00:00:00",
+          "train_end": "2025-12-05 00:00:00",
+          "val_start": "2025-12-05 00:00:00",
+          "val_end": "2026-02-13 00:00:00",
+          "test_start": "2026-02-13 00:00:00",
+          "test_end": "2026-05-19 00:00:00"
+        },
+        "rows": {
+          "raw": 328812,
+          "features": 43808,
+          "pair": 15751,
+          "train": 9450,
+          "val": 3150,
+          "test": 3151
+        },
+        "checks": {
+          "time_order_ok": true,
+          "split_no_overlap": true,
+          "leakage_suspected": false,
+          "leakage_reasons": []
+        },
+        "flags": {
+          "net_issue": false,
+          "eod_only_training": false,
+          "intraday_only_training": false,
+          "mode_mismatch": false,
+          "stale_train_gap": true,
+          "leakage_suspected": false
+        },
+        "quality": {
+          "train_data_age_hours": 187.789,
+          "known_gap_hours": 187.789,
+          "stale_threshold_hours": 168.0,
+          "network_issue_flag": false
+        },
+        "penalty_recommendation": {
+          "suggested_penalty_pct": 1.649,
+          "severity": "low"
+        },
+        "notes": [
+          "full_head_retrain",
+          "train_data_age_gt_168h"
+        ],
+        "env_snapshot": {
+          "duckdb_version": "1.1.3",
+          "python_version": "3.10.11",
+          "platform": "macOS-26.4.1-arm64-arm-64bit"
+        },
+        "created_at": "2026-05-26T19:47:21",
+        "updated_at": "2026-05-26T19:47:21"
+      },
+      "head_feature_columns": {
+        "direction": "models/ultra_hybrid/eod_stocks/feature_columns.pkl",
+        "spike": "models/ultra_hybrid/eod_stocks/feature_columns.pkl",
+        "gain": "models/ultra_hybrid/eod_stocks/feature_columns.pkl",
+        "stop": "models/ultra_hybrid/eod_stocks/feature_columns.pkl"
+      }
+    },
+    "INTRADAY_INDEX_15M": {
+      "best_val_acc": 0.5471311475409836,
+      "best_test_acc": 0.5801331285202252,
+      "best_test_bal_acc": 0.5916231371946536,
+      "threshold": 0.41000011563301086,
+      "params": {
+        "n_estimators": 1080,
+        "learning_rate": 0.023,
+        "max_depth": 2,
+        "min_child_weight": 11,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "feature_kept": 96,
+      "model": "models/ultra_hybrid/intraday_index_15m/direction_model.json",
+      "meta": "models/ultra_hybrid/intraday_index_15m/meta.json",
+      "heads": {
+        "gain": "models/ultra_hybrid/intraday_index_15m/gain_model.json",
+        "stop": "models/ultra_hybrid/intraday_index_15m/stop_model.json",
+        "spike": "models/ultra_hybrid/intraday_index_15m/spike_model.json",
+        "direction": "models/ultra_hybrid/intraday_index_15m/direction_model.json"
+      },
+      "segment_thresholds": {
+        "direction": 0.41000011563301086,
+        "spike": 0.4399997591972351
+      },
+      "head_metrics": {
+        "gain_rmse": 4.573279857635498,
+        "gain_mae": 2.1825382709503174,
+        "stop_rmse": 3.1888670921325684,
+        "stop_mae": 1.7767059803009033,
+        "spike_accuracy": 0.6303123399897593,
+        "spike_balanced_accuracy": 0.6466271225352984,
+        "spike_label_min_return_pct": 1.5,
+        "spike_threshold": 0.4399997591972351,
+        "spike_threshold_objective": "balanced_accuracy",
+        "spike_val_threshold_objective_score": 0.6164502164502165
+      },
+      "feature_columns": "models/ultra_hybrid/intraday_index_15m/feature_columns.pkl",
+      "training_context": {
+        "schema_version": "v1",
+        "run_id": "fresh_retrain_20260526_194715",
+        "run_type": "fresh_retrain",
+        "segment": "INTRADAY_INDEX_15M",
+        "source": "INTRADAY",
+        "feature_mode": "full",
+        "feature_count": 96,
+        "time_col": "ts",
+        "data_window": {
+          "raw_start": "2025-06-26 10:00:00",
+          "raw_end": "2026-03-05 15:15:00",
+          "pair_start": "2025-10-27 10:30:00",
+          "pair_end": "2026-03-05 14:45:00"
+        },
+        "split_window": {
+          "train_start": "2025-10-27 10:30:00",
+          "train_end": "2026-02-24 14:30:00",
+          "val_start": "2026-02-24 14:30:00",
+          "val_end": "2026-02-27 10:15:00",
+          "test_start": "2026-02-27 10:15:00",
+          "test_end": "2026-03-05 14:45:00"
+        },
+        "rows": {
+          "raw": 220469,
+          "features": 22428,
+          "pair": 9762,
+          "train": 5857,
+          "val": 1952,
+          "test": 1953
+        },
+        "checks": {
+          "time_order_ok": true,
+          "split_no_overlap": true,
+          "leakage_suspected": false,
+          "leakage_reasons": []
+        },
+        "flags": {
+          "net_issue": false,
+          "eod_only_training": false,
+          "intraday_only_training": false,
+          "mode_mismatch": false,
+          "stale_train_gap": true,
+          "leakage_suspected": false
+        },
+        "quality": {
+          "train_data_age_hours": 1973.04,
+          "known_gap_hours": 1973.04,
+          "stale_threshold_hours": 168.0,
+          "network_issue_flag": false
+        },
+        "penalty_recommendation": {
+          "suggested_penalty_pct": 20.0,
+          "severity": "medium"
+        },
+        "notes": [
+          "full_head_retrain",
+          "train_data_age_gt_168h"
+        ],
+        "env_snapshot": {
+          "duckdb_version": "1.1.3",
+          "python_version": "3.10.11",
+          "platform": "macOS-26.4.1-arm64-arm-64bit"
+        },
+        "created_at": "2026-05-26T19:47:25",
+        "updated_at": "2026-05-26T19:47:25"
+      },
+      "head_feature_columns": {
+        "direction": "models/ultra_hybrid/intraday_index_15m/feature_columns.pkl",
+        "spike": "models/ultra_hybrid/intraday_index_15m/feature_columns.pkl",
+        "gain": "models/ultra_hybrid/intraday_index_15m/feature_columns.pkl",
+        "stop": "models/ultra_hybrid/intraday_index_15m/feature_columns.pkl"
+      }
+    },
+    "INTRADAY_STOCKS_15M": {
+      "best_val_acc": 0.6137313432835821,
+      "best_test_acc": 0.5770149253731344,
+      "best_test_bal_acc": 0.5770149253731343,
+      "threshold": 0.5200003385543823,
+      "params": {
+        "n_estimators": 1620,
+        "learning_rate": 0.008,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.3000000000000003,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "feature_kept": 96,
+      "model": "models/ultra_hybrid/intraday_stocks_15m/direction_model.json",
+      "meta": "models/ultra_hybrid/intraday_stocks_15m/meta.json",
+      "heads": {
+        "gain": "models/ultra_hybrid/intraday_stocks_15m/gain_model.json",
+        "stop": "models/ultra_hybrid/intraday_stocks_15m/stop_model.json",
+        "spike": "models/ultra_hybrid/intraday_stocks_15m/spike_model.json",
+        "direction": "models/ultra_hybrid/intraday_stocks_15m/direction_model.json"
+      },
+      "segment_thresholds": {
+        "direction": 0.5200003385543823,
+        "spike": 0.44999974966049194
+      },
+      "head_metrics": {
+        "gain_rmse": 3.0674760341644287,
+        "gain_mae": 1.9658299684524536,
+        "stop_rmse": 2.8804924488067627,
+        "stop_mae": 1.9251961708068848,
+        "spike_accuracy": 0.591044776119403,
+        "spike_balanced_accuracy": 0.5934304582063931,
+        "spike_label_min_return_pct": 1.0,
+        "spike_threshold": 0.44999974966049194,
+        "spike_threshold_objective": "balanced_accuracy",
+        "spike_val_threshold_objective_score": 0.6273314127187366
+      },
+      "feature_columns": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl",
+      "training_context": {
+        "schema_version": "v1",
+        "run_id": "fresh_retrain_20260526_194715",
+        "run_type": "fresh_retrain",
+        "segment": "INTRADAY_STOCKS_15M",
+        "source": "INTRADAY",
+        "feature_mode": "full",
+        "feature_count": 96,
+        "time_col": "ts",
+        "data_window": {
+          "raw_start": "2026-01-01 09:30:00",
+          "raw_end": "2026-03-06 15:15:00",
+          "pair_start": "2026-01-05 10:45:00",
+          "pair_end": "2026-03-05 14:45:00"
+        },
+        "split_window": {
+          "train_start": "2026-01-05 10:45:00",
+          "train_end": "2026-02-24 09:45:00",
+          "val_start": "2026-02-24 09:45:00",
+          "val_end": "2026-02-26 12:30:00",
+          "test_start": "2026-02-26 12:30:00",
+          "test_end": "2026-03-05 14:45:00"
+        },
+        "rows": {
+          "raw": 106264,
+          "features": 47072,
+          "pair": 16749,
+          "train": 10049,
+          "val": 3350,
+          "test": 3350
+        },
+        "checks": {
+          "time_order_ok": true,
+          "split_no_overlap": true,
+          "leakage_suspected": false,
+          "leakage_reasons": []
+        },
+        "flags": {
+          "net_issue": false,
+          "eod_only_training": false,
+          "intraday_only_training": false,
+          "mode_mismatch": false,
+          "stale_train_gap": true,
+          "leakage_suspected": false
+        },
+        "quality": {
+          "train_data_age_hours": 1973.044,
+          "known_gap_hours": 1973.044,
+          "stale_threshold_hours": 168.0,
+          "network_issue_flag": false
+        },
+        "penalty_recommendation": {
+          "suggested_penalty_pct": 20.0,
+          "severity": "medium"
+        },
+        "notes": [
+          "full_head_retrain",
+          "train_data_age_gt_168h"
+        ],
+        "env_snapshot": {
+          "duckdb_version": "1.1.3",
+          "python_version": "3.10.11",
+          "platform": "macOS-26.4.1-arm64-arm-64bit"
+        },
+        "created_at": "2026-05-26T19:47:37",
+        "updated_at": "2026-05-26T19:47:37"
+      },
+      "head_feature_columns": {
+        "direction": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl",
+        "spike": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl",
+        "gain": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl",
+        "stop": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl"
+      }
+    }
+  },
+  "updated_at": "2026-05-26T19:47:37.053836",
+  "fresh_retrain_at": "2026-05-26T19:47:15.283994",
+  "best_mix_deploy_at": "2026-03-02T11:41:56.597369",
+  "best_mix_backup_dir": "/Users/shakti/Desktop/shakti xgboost with 15m/logs/ultra_bestmix_backup_20260302_114051",
+  "training_runs": [
+    {
+      "run_id": "metadata_backfill_20260301_230205",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-01T23:02:05",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:02:05",
+          "feature_mode": "full",
+          "feature_count": 60,
+          "train_data_age_hours": 1319.035,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 55.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:02:05",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1343.035,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 55.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:02:05",
+          "feature_mode": "full",
+          "feature_count": 84,
+          "train_data_age_hours": 128.535,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:02:05",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 320.535,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 47.711
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260301_230436",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-01T23:04:36",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:04:36",
+          "feature_mode": "full",
+          "feature_count": 60,
+          "train_data_age_hours": 1319.077,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:04:36",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1343.077,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:04:36",
+          "feature_mode": "full",
+          "feature_count": 84,
+          "train_data_age_hours": 128.577,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:04:36",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 320.577,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 12.715
+        }
+      }
+    },
+    {
+      "run_id": "best_mix_20260301_231553",
+      "run_type": "best_mix_deploy",
+      "created_at": "2026-03-01T23:16:34",
+      "segments": {
+        "INTRADAY_INDEX_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-01T23:15:58",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 56.516,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-01T23:16:11",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 56.52,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_INDEX": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-01T23:16:20",
+          "feature_mode": "pruned",
+          "feature_count": 53,
+          "train_data_age_hours": 119.272,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-01T23:16:33",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 119.276,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260301_235542",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-01T23:55:42",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:55:42",
+          "feature_mode": "pruned",
+          "feature_count": 53,
+          "train_data_age_hours": 1319.929,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:55:42",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1343.929,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:55:42",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 129.429,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-01T23:55:42",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 321.429,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 12.786
+        }
+      }
+    },
+    {
+      "run_id": "best_mix_20260302_001526",
+      "run_type": "best_mix_deploy",
+      "created_at": "2026-03-02T00:16:06",
+      "segments": {
+        "INTRADAY_INDEX_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T00:15:31",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 57.509,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T00:15:44",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 57.512,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_INDEX": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T00:15:52",
+          "feature_mode": "pruned",
+          "feature_count": 47,
+          "train_data_age_hours": 120.265,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T00:16:05",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 120.268,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        }
+      }
+    },
+    {
+      "run_id": "best_mix_20260302_090526",
+      "run_type": "best_mix_deploy_partial",
+      "created_at": "2026-03-02T09:05:51",
+      "segments": {
+        "INTRADAY_INDEX_15M": {
+          "run_type": "best_mix_deploy_partial",
+          "created_at": "2026-03-02T09:05:32",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 66.342,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_INDEX": {
+          "run_type": "best_mix_deploy_partial",
+          "created_at": "2026-03-02T09:05:39",
+          "feature_mode": "pruned",
+          "feature_count": 41,
+          "train_data_age_hours": 129.094,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "best_mix_deploy_partial",
+          "created_at": "2026-03-02T09:05:51",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 129.098,
+          "leakage_suspected": true,
+          "suggested_penalty_pct": 35.0
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260302_092139",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-02T09:21:39",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:21:39",
+          "feature_mode": "pruned",
+          "feature_count": 41,
+          "train_data_age_hours": 1329.361,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:21:39",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1353.361,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:21:39",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 138.861,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:21:39",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 330.861,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 13.572
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260302_092246",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-02T09:22:46",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:22:46",
+          "feature_mode": "pruned",
+          "feature_count": 41,
+          "train_data_age_hours": 1329.38,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:22:46",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1353.38,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:22:46",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 138.88,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T09:22:46",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 330.88,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 13.573
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260302_114049",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-02T11:40:49",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:40:49",
+          "feature_mode": "pruned",
+          "feature_count": 41,
+          "train_data_age_hours": 1331.681,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:40:49",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1355.681,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:40:49",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 141.181,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:40:49",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 333.181,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 13.765
+        }
+      }
+    },
+    {
+      "run_id": "best_mix_20260302_114051",
+      "run_type": "best_mix_deploy",
+      "created_at": "2026-03-02T11:41:56",
+      "segments": {
+        "INTRADAY_INDEX_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:01",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 0.684,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:23",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 0.69,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "EOD_INDEX": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:35",
+          "feature_mode": "pruned",
+          "feature_count": 35,
+          "train_data_age_hours": 131.693,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:55",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 131.699,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260302_114208",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-02T11:42:09",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:42:08",
+          "feature_mode": "pruned",
+          "feature_count": 35,
+          "train_data_age_hours": 1331.702,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:42:08",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 1355.702,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:42:08",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 141.202,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "metadata_backfill",
+          "created_at": "2026-03-02T11:42:09",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 333.203,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 13.767
+        }
+      }
+    },
+    {
+      "run_id": "metadata_backfill_20260302_114409",
+      "run_type": "metadata_backfill",
+      "created_at": "2026-03-02T11:44:09",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:35",
+          "feature_mode": "pruned",
+          "feature_count": 35,
+          "train_data_age_hours": 131.693,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "EOD_STOCKS": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:55",
+          "feature_mode": "full",
+          "feature_count": 68,
+          "train_data_age_hours": 131.699,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:01",
+          "feature_mode": "pruned",
+          "feature_count": 84,
+          "train_data_age_hours": 0.684,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "best_mix_deploy",
+          "created_at": "2026-03-02T11:41:23",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 0.69,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 0.0
+        }
+      }
+    },
+    {
+      "run_id": "gap_challenger_20260303_164130",
+      "run_type": "gap_challenger_deploy",
+      "created_at": "2026-03-03T16:42:43",
+      "segments": {}
+    },
+    {
+      "run_id": "fresh_retrain_20260526_194715",
+      "run_type": "fresh_retrain",
+      "created_at": "2026-05-26T19:47:37",
+      "segments": {
+        "EOD_INDEX": {
+          "run_type": "fresh_retrain",
+          "created_at": "2026-05-26T19:47:17",
+          "feature_mode": "full",
+          "feature_count": 48,
+          "train_data_age_hours": 187.788,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 1.649
+        },
+        "EOD_STOCKS": {
+          "run_type": "fresh_retrain",
+          "created_at": "2026-05-26T19:47:21",
+          "feature_mode": "full",
+          "feature_count": 48,
+          "train_data_age_hours": 187.789,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 1.649
+        },
+        "INTRADAY_INDEX_15M": {
+          "run_type": "fresh_retrain",
+          "created_at": "2026-05-26T19:47:25",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 1973.04,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        },
+        "INTRADAY_STOCKS_15M": {
+          "run_type": "fresh_retrain",
+          "created_at": "2026-05-26T19:47:37",
+          "feature_mode": "full",
+          "feature_count": 96,
+          "train_data_age_hours": 1973.044,
+          "leakage_suspected": false,
+          "suggested_penalty_pct": 20.0
+        }
+      }
+    }
+  ],
+  "latest_training_run_id": "fresh_retrain_20260526_194715",
+  "latest_training_run_type": "fresh_retrain",
+  "gap_challenger_deploy_at": "2026-03-03T16:42:43.684402",
+  "gap_challenger_backup_dir": "/Users/shakti/Desktop/shakti xgboost with 15m/logs/ultra_gap_challenger_backup_20260303_164130",
+  "symbol_head_overrides": {
+    "EOD_STOCKS": {
+      "AXISBANK": {
+        "thresholds": {
+          "direction": 0.334826172903939,
+          "spike": 0.20878715902301895
+        },
+        "regression_adjustments": {
+          "gain": {
+            "scale": 0.6931434097773742,
+            "bias": -0.45014228564133174
+          },
+          "stop": {
+            "scale": 0.8010754993859288,
+            "bias": 0.3677416284469423
+          }
+        }
+      },
+      "HDFCBANK": {
+        "thresholds": {
+          "direction": 0.2356064814542021,
+          "spike": 0.3056803594099865
+        },
+        "regression_adjustments": {
+          "gain": {
+            "scale": 0.5570086976783346,
+            "bias": -3.7385156576498493
+          },
+          "stop": {
+            "scale": 0.5504557789010804,
+            "bias": 3.45890916913071
+          }
+        }
+      },
+      "INFY": {
+        "thresholds": {
+          "direction": 0.19191711024608019,
+          "spike": 0.22154381729160566
+        },
+        "regression_adjustments": {
+          "gain": {
+            "scale": 0.6336242699869388,
+            "bias": 0.7950027435973208
+          },
+          "stop": {
+            "scale": 0.5721638819789212,
+            "bias": 0.39422061164989997
+          }
+        }
+      },
+      "M&M": {
+        "thresholds": {
+          "direction": 0.2725804136044814,
+          "spike": 0.24729783219512314
+        },
+        "regression_adjustments": {
+          "gain": {
+            "scale": 0.5759422902507118,
+            "bias": -1.1479820996391905
+          },
+          "stop": {
+            "scale": 0.8206956186536207,
+            "bias": 0.6135100804430136
+          }
+        }
+      }
+    },
+    "EOD_INDEX": {}
+  },
+  "symbol_override_tuner_updated_at": "2026-03-07T09:45:00.000000",
+  "symbol_override_tuner_source": "sandbox_eod_symbolwise_head_tuner_latest.json",
+  "tuned_deploy_policy": {
+    "mode": "evidence_gated_partial",
+    "promoted_segments": [
+      "EOD_STOCKS_SYMBOL_OVERRIDES"
+    ],
+    "held_base_segments": [
+      "EOD_INDEX",
+      "INTRADAY_INDEX_15M",
+      "INTRADAY_STOCKS_15M"
+    ],
+    "rationale": "intraday_tuned_variants_not_stable_across_holdouts_and_1m_smokes"
+  },
+  "retrained_at": "2026-05-24T17:41:00",
+  "training_profile": "LAST_180D (Recommended)",
+  "training_window": "2025-11-25 to 2026-05-22"
+}

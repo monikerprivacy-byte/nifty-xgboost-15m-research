@@ -1,0 +1,53 @@
+# SHAKTI Trading Desk - Python 3.12 Compatible
+# v8.0 - XGBoost Migration (Transformer removed)
+
+# Core Data Processing
+polars==0.20.10
+pandas==2.2.2
+numpy==1.26.4
+openchart==0.2.0
+
+# Database
+# NOTE: 1.4.4 crashed repeatedly on macOS ARM64 in this workload.
+# Keep runtime on a validated stable line for this project/runtime.
+duckdb==1.1.3
+
+# Machine Learning
+xgboost==2.0.3
+# Keep sklearn aligned with serialized model artifacts in this repo.
+scikit-learn==1.5.1
+optuna==4.8.0
+joblib==1.4.2
+
+# Broker SDK compatibility
+requests==2.31.0
+truedata-ws==5.0.11
+
+# Logging
+loguru==0.7.2
+
+# Progress Bars
+tqdm==4.66.1
+
+# UI Frameworks
+PyQt6==6.6.1
+streamlit==1.35.0
+fastapi==0.111.0
+uvicorn==0.30.1
+websockets==12.0
+wsproto==1.2.0
+fyers-apiv3==3.1.10
+
+# Plotting
+matplotlib==3.9.0
+plotly==5.22.0
+
+# Development
+pytest==7.4.3
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Environment
+python-dotenv==1.0.0
+python-dateutil==2.9.0

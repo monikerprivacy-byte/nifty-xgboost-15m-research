@@ -1,0 +1,271 @@
+{
+  "generated_at": "2026-03-22T09:46:17.466319",
+  "segment": "INTRADAY_INDEX_15M",
+  "symbol": "SENSEX",
+  "mode": "research_best_shadow_seed_noeod",
+  "hard_gate_selected": true,
+  "dataset": {
+    "rows": {
+      "raw": 2796,
+      "features": 936,
+      "pair": 354,
+      "train": 212,
+      "val": 71,
+      "test": 71
+    },
+    "sanitize_summary": {
+      "feature_count": 154,
+      "fill_or_null_events": 0,
+      "clip_touch_events": 2465
+    },
+    "feature_seed": "shadow_index_union",
+    "drop_eod_values": true,
+    "dropped_eod_feature_count": 14
+  },
+  "baseline_metrics": {
+    "class_score": 0.2303,
+    "direction_balanced_accuracy": 0.3371,
+    "direction_recall": 0.1429,
+    "direction_precision": 0.0323,
+    "spike_balanced_accuracy": 0.3214,
+    "spike_recall": 0.0,
+    "spike_precision": 0.0,
+    "signal_rate": 0.338,
+    "big_move_capture_spike_recall": 0.625,
+    "gain_rmse": 5.3606,
+    "stop_rmse": 5.3396,
+    "combined_rmse": 10.7002,
+    "no_signal_flag": false
+  },
+  "best": {
+    "feature_pack": "seed_shadow_noeod",
+    "candidate_name": "stable_bridge_1",
+    "candidate_params": {
+      "n_estimators": 2050,
+      "learning_rate": 0.008,
+      "max_depth": 2,
+      "min_child_weight": 21.0,
+      "subsample": 0.9,
+      "colsample_bytree": 0.78,
+      "reg_alpha": 1.02,
+      "reg_lambda": 6.6,
+      "gamma": 0.23
+    },
+    "weighted": true,
+    "feature_count": 35,
+    "thresholds": {
+      "direction": 0.91,
+      "spike": 0.55
+    },
+    "metrics": {
+      "class_score": 0.3267,
+      "direction_balanced_accuracy": 0.3683,
+      "direction_recall": 0.1429,
+      "direction_precision": 0.037,
+      "spike_balanced_accuracy": 0.5643,
+      "spike_recall": 1.0,
+      "spike_precision": 0.0161,
+      "signal_rate": 0.3803,
+      "big_move_capture_spike_recall": 0.75,
+      "gain_rmse": 5.2542,
+      "stop_rmse": 5.2066,
+      "combined_rmse": 10.4608,
+      "no_signal_flag": false
+    },
+    "delta_vs_baseline": {
+      "class_score": 0.0964,
+      "direction_balanced_accuracy": 0.0312,
+      "direction_recall": 0.0,
+      "spike_balanced_accuracy": 0.2429,
+      "spike_recall": 1.0,
+      "signal_rate": 0.0423,
+      "big_move_capture_spike_recall": 0.125,
+      "gain_rmse_delta": -0.1064,
+      "stop_rmse_delta": -0.133,
+      "combined_rmse_delta": -0.2394,
+      "gain_rmse_improvement_pct": 1.9855,
+      "stop_rmse_improvement_pct": 2.4899,
+      "combined_rmse_improvement_pct": 2.2372
+    },
+    "sensex_guarded_objective": 0.428146,
+    "overfitting_risk": {
+      "level": "MEDIUM",
+      "direction_train_minus_val_bal": 0.16638428344310696,
+      "spike_train_minus_val_bal": 0.02627521288235568,
+      "gain_val_minus_train_rmse": -5.462708984754477,
+      "stop_val_minus_train_rmse": 0.4726709335613739
+    },
+    "gate": {
+      "class_non_negative": true,
+      "combined_rmse_non_positive": true,
+      "signal_rate_in_band": true,
+      "overfit_not_high": true,
+      "all_pass": true
+    },
+    "prune_info": {
+      "enabled": true,
+      "threshold": 0.019,
+      "keep_count": 35,
+      "drop_count": 56,
+      "fallback_used": false,
+      "top_ranked": [
+        [
+          "ce_reversal_impulse_5",
+          0.11288
+        ],
+        [
+          "pe_underlying_trend_5",
+          0.106987
+        ],
+        [
+          "ce_underlying_trend_5",
+          0.098289
+        ],
+        [
+          "ce_momentum_3",
+          0.07867
+        ],
+        [
+          "pe_atr_5",
+          0.065114
+        ],
+        [
+          "pe_ease_of_movement",
+          0.064792
+        ],
+        [
+          "pe_reversal_impulse_5",
+          0.064446
+        ],
+        [
+          "pe_strike_underlying_ratio",
+          0.063709
+        ],
+        [
+          "pe_underlying_velocity_3",
+          0.061779
+        ],
+        [
+          "ce_strike_underlying_ratio",
+          0.058388
+        ],
+        [
+          "ce_underlying_velocity_3",
+          0.057915
+        ],
+        [
+          "pe_force_index",
+          0.054619
+        ],
+        [
+          "ce_momentum_5",
+          0.053554
+        ],
+        [
+          "pe_option_underlying_beta_5",
+          0.045127
+        ],
+        [
+          "ce_moneyness",
+          0.044966
+        ],
+        [
+          "ce_close_vwap_gap_15m",
+          0.044268
+        ],
+        [
+          "ce_ema_9",
+          0.034612
+        ],
+        [
+          "pe_time_to_expiry_norm",
+          0.033954
+        ],
+        [
+          "ce_oi_ma_ratio_3",
+          0.029895
+        ],
+        [
+          "pe_sma_30",
+          0.028777
+        ]
+      ]
+    },
+    "threshold_retune": {
+      "applied": true,
+      "objective_val": 0.6676,
+      "metrics_val": {
+        "class_score": 0.5353,
+        "direction_balanced_accuracy": 0.5779,
+        "direction_recall": 0.5676,
+        "direction_precision": 0.6,
+        "spike_balanced_accuracy": 0.5455,
+        "spike_recall": 1.0,
+        "spike_precision": 0.2424,
+        "signal_rate": 0.493,
+        "big_move_capture_spike_recall": 1.0,
+        "gain_rmse": 3.0744,
+        "stop_rmse": 3.0469,
+        "combined_rmse": 6.1213,
+        "no_signal_flag": false
+      }
+    },
+    "signal_band_rescue": {
+      "applied": true,
+      "thresholds": {
+        "direction": 0.91,
+        "spike": 0.55
+      },
+      "objective": 0.4281
+    },
+    "regression_mode": {
+      "gain_affine_calibration": {
+        "enabled": true,
+        "scale": 0.5,
+        "bias": -0.7259938275935568,
+        "clip_lo": -47.95107336044312,
+        "clip_hi": 7.077640888690947,
+        "base_rmse_val": 3.541926781671772,
+        "calibrated_rmse_val": 3.0744362450711913
+      },
+      "stop_affine_calibration": {
+        "enabled": true,
+        "scale": 0.5,
+        "bias": 0.747630123809487,
+        "clip_lo": -7.077640888690948,
+        "clip_hi": 15.0,
+        "base_rmse_val": 3.48550224897768,
+        "calibrated_rmse_val": 3.046889780382204
+      }
+    }
+  },
+  "artifact_paths": {
+    "direction": "/Users/shakti/Desktop/shakti xgboost with 15m/models/ultra_hybrid_shadow/sensex_intraday_15m_best_research/direction_model.json",
+    "spike": "/Users/shakti/Desktop/shakti xgboost with 15m/models/ultra_hybrid_shadow/sensex_intraday_15m_best_research/spike_model.json",
+    "gain": "/Users/shakti/Desktop/shakti xgboost with 15m/models/ultra_hybrid_shadow/sensex_intraday_15m_best_research/gain_model.json",
+    "stop": "/Users/shakti/Desktop/shakti xgboost with 15m/models/ultra_hybrid_shadow/sensex_intraday_15m_best_research/stop_model.json",
+    "feature_columns": "/Users/shakti/Desktop/shakti xgboost with 15m/models/ultra_hybrid_shadow/sensex_intraday_15m_best_research/feature_columns.pkl"
+  },
+  "calibration": {
+    "gain": {
+      "enabled": true,
+      "scale": 0.5,
+      "bias": -0.7259938275935568,
+      "clip_lo": -47.95107336044312,
+      "clip_hi": 7.077640888690947
+    },
+    "stop": {
+      "enabled": true,
+      "scale": 0.5,
+      "bias": 0.747630123809487,
+      "clip_lo": -7.077640888690948,
+      "clip_hi": 15.0
+    }
+  },
+  "source_reports": [
+    "logs/sensex_brain_research_median_pruned_20260311_204720.json",
+    "logs/sensex_brain_research_median_pruned_20260311_205217.json",
+    "logs/sensex_brain_research_median_pruned_20260311_205736.json",
+    "logs/sensex_brain_research_median_pruned_20260311_221455.json"
+  ]
+}

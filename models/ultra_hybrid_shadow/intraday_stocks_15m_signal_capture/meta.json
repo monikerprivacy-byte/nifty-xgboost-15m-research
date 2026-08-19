@@ -1,0 +1,1514 @@
+{
+  "segment": "INTRADAY_STOCKS_15M",
+  "source": "INTRADAY",
+  "symbols": [
+    "RELIANCE",
+    "HDFCBANK",
+    "BHARTIARTL",
+    "ICICIBANK",
+    "BAJFINANCE",
+    "SBIN",
+    "AXISBANK",
+    "KOTAKBANK"
+  ],
+  "forward_bars": 2,
+  "split": {
+    "train_end": "2026-02-04 14:30:00",
+    "val_end": "2026-02-16 14:30:00"
+  },
+  "rows": {
+    "raw": 168778,
+    "features": 102056,
+    "pair": 39732,
+    "train": 23839,
+    "val": 7946,
+    "test": 7947
+  },
+  "objective": "maximize_raw_accuracy",
+  "feature_pruning": {
+    "start": 88,
+    "drop": 20,
+    "kept": 68,
+    "dropped_features": [
+      "ce_sma_9",
+      "ce_sma_21",
+      "ce_sma_30",
+      "ce_ema_9",
+      "ce_trend_strength_20",
+      "ce_trend_strength_30",
+      "ce_atr_normalized",
+      "ce_high_low_range",
+      "ce_volatility_regime",
+      "ce_intraday_volatility",
+      "ce_obv_5",
+      "ce_force_index",
+      "ce_ease_of_movement",
+      "ce_iv_rank_ce",
+      "ce_iv_rank_pe",
+      "ce_iv_skew",
+      "ce_pe_atm_corr_5",
+      "ce_pe_otm_divergence",
+      "ce_volume_ma_ratio_3",
+      "ce_oi_ma_ratio_3"
+    ]
+  },
+  "best": {
+    "params": {
+      "n_estimators": 1620,
+      "learning_rate": 0.008,
+      "max_depth": 4,
+      "min_child_weight": 10,
+      "subsample": 0.9,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 3.3000000000000003,
+      "gamma": 0.1,
+      "early_stopping_rounds": 80
+    },
+    "threshold": 0.5000002980232239,
+    "val_accuracy": 0.6185502139441228,
+    "val_threshold_objective_score": 0.6206681448221008,
+    "threshold_objective": "balanced_accuracy",
+    "test_accuracy": 0.6206115515288788,
+    "test_balanced_accuracy": 0.6173310027182953,
+    "pos_train": 0.42447250304123496,
+    "pos_test": 0.4436894425569397
+  },
+  "top5_trials": [
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5000000000000002,
+      "val_accuracy": 0.5314882032667877,
+      "test_accuracy": 0.5209077776933019,
+      "test_balanced_accuracy": 0.5045393743904958
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5000000000000002,
+      "val_accuracy": 0.5314882032667877,
+      "test_accuracy": 0.5209077776933019,
+      "test_balanced_accuracy": 0.5045393743904958
+    }
+  ],
+  "all_trials": [
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5269963702359347,
+      "test_accuracy": 0.5209838059758231,
+      "test_balanced_accuracy": 0.5
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5312159709618874,
+      "test_accuracy": 0.5231125978864137,
+      "test_balanced_accuracy": 0.505491917173521
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5000000000000002,
+      "val_accuracy": 0.5314882032667877,
+      "test_accuracy": 0.5209077776933019,
+      "test_balanced_accuracy": 0.5045393743904958
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5312159709618874,
+      "test_accuracy": 0.5231125978864137,
+      "test_balanced_accuracy": 0.505491917173521
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5000000000000002,
+      "val_accuracy": 0.5314882032667877,
+      "test_accuracy": 0.5209077776933019,
+      "test_balanced_accuracy": 0.5045393743904958
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5312159709618874,
+      "test_accuracy": 0.5231125978864137,
+      "test_balanced_accuracy": 0.505491917173521
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5000000000000002,
+      "val_accuracy": 0.5314882032667877,
+      "test_accuracy": 0.5209077776933019,
+      "test_balanced_accuracy": 0.5045393743904958
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5303992740471869,
+      "test_accuracy": 0.5238728807116247,
+      "test_balanced_accuracy": 0.5058795678817382
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5303992740471869,
+      "test_accuracy": 0.5238728807116247,
+      "test_balanced_accuracy": 0.5058795678817382
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.531578947368421,
+      "test_accuracy": 0.5242910362654908,
+      "test_balanced_accuracy": 0.5069840794009359
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.5100000000000002,
+      "val_accuracy": 0.5303992740471869,
+      "test_accuracy": 0.5238728807116247,
+      "test_balanced_accuracy": 0.5058795678817382
+    }
+  ],
+  "artifacts": {
+    "direction_model": "models/ultra_hybrid/intraday_stocks_15m/direction_model.json",
+    "feature_columns": "models/ultra_hybrid/intraday_stocks_15m/feature_columns.pkl"
+  },
+  "generated_at": "2026-03-02T11:41:23.210875",
+  "heads": {
+    "direction": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/direction_model.json",
+    "spike": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/spike_model.json",
+    "gain": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/gain_model.json",
+    "stop": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/stop_model.json"
+  },
+  "head_metrics": {
+    "gain_rmse": 2.791029453277588,
+    "gain_mae": 1.673470139503479,
+    "stop_rmse": 2.6353511810302734,
+    "stop_mae": 1.6340875625610352,
+    "spike_accuracy": 0.7071851012960866,
+    "spike_balanced_accuracy": 0.6231506866156059,
+    "spike_label_min_return_pct": 1.0,
+    "spike_threshold": 0.4699997305870056,
+    "spike_threshold_objective": "balanced_accuracy",
+    "spike_val_threshold_objective_score": 0.6157145163975619
+  },
+  "segment_thresholds": {
+    "direction": 0.570000410079956,
+    "spike": 0.629999577999115
+  },
+  "updated_at": "2026-03-02T11:41:23.211235",
+  "training_context": {
+    "schema_version": "v1",
+    "run_id": "shadow_stocks_capture_20260316_153945",
+    "run_type": "shadow_signal_capture_stocks",
+    "segment": "INTRADAY_STOCKS_15M",
+    "source": "INTRADAY",
+    "candidate_name": "capture_weighted_lowlr",
+    "weighted": true,
+    "feature_count": 14,
+    "created_at": "2026-03-16T15:39:45.821216+05:30",
+    "notes": [
+      "shadow_pack_only_no_live_promotion",
+      "signal_capture_gap_calculus_timing_features",
+      "stocks_candidate_from_tuner_grid"
+    ]
+  },
+  "training_context_history": [
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_230205",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:00",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:00",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 320.535,
+        "known_gap_hours": 320.535,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 47.711,
+        "severity": "high"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "split_overlap_or_touch",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:02:05",
+      "updated_at": "2026-03-01T23:02:05"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_230436",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 320.577,
+        "known_gap_hours": 320.577,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 12.715,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:04:36",
+      "updated_at": "2026-03-01T23:04:36"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260301_231553",
+      "run_type": "best_mix_deploy",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "2026-02-09 11:15:00",
+        "raw_end": "2026-02-27 15:15:00",
+        "pair_start": "2026-02-10 10:30:00",
+        "pair_end": "2026-02-27 14:45:00"
+      },
+      "split_window": {
+        "train_start": "2026-02-10 10:30:00",
+        "train_end": "2026-02-23 10:00:00",
+        "val_start": "2026-02-23 10:00:00",
+        "val_end": "2026-02-25 12:15:00",
+        "test_start": "2026-02-25 12:15:00",
+        "test_end": "2026-02-27 14:45:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 56.52,
+        "known_gap_hours": 56.52,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 35.0,
+        "severity": "high"
+      },
+      "notes": [
+        "trained_heads=direction,spike",
+        "split_overlap_or_touch"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:16:11",
+      "updated_at": "2026-03-01T23:16:11"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_235542",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 321.429,
+        "known_gap_hours": 321.429,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 12.786,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:55:42",
+      "updated_at": "2026-03-01T23:55:42"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260302_001526",
+      "run_type": "best_mix_deploy",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "2026-02-09 11:15:00",
+        "raw_end": "2026-02-27 15:15:00",
+        "pair_start": "2026-02-10 10:30:00",
+        "pair_end": "2026-02-27 14:45:00"
+      },
+      "split_window": {
+        "train_start": "2026-02-10 10:30:00",
+        "train_end": "2026-02-23 10:00:00",
+        "val_start": "2026-02-23 10:00:00",
+        "val_end": "2026-02-25 12:15:00",
+        "test_start": "2026-02-25 12:15:00",
+        "test_end": "2026-02-27 14:45:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 57.512,
+        "known_gap_hours": 57.512,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 35.0,
+        "severity": "high"
+      },
+      "notes": [
+        "trained_heads=direction,spike",
+        "split_overlap_or_touch"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T00:15:44",
+      "updated_at": "2026-03-02T00:15:44"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_092139",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 330.861,
+        "known_gap_hours": 330.861,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 13.572,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T09:21:39",
+      "updated_at": "2026-03-02T09:21:39"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_092246",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 330.88,
+        "known_gap_hours": 330.88,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 13.573,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T09:22:46",
+      "updated_at": "2026-03-02T09:22:46"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_114049",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 148597,
+        "features": 86598,
+        "pair": 33543,
+        "train": 20125,
+        "val": 6709,
+        "test": 6709
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 333.181,
+        "known_gap_hours": 333.181,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 13.765,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:40:49",
+      "updated_at": "2026-03-02T11:40:49"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260302_114051",
+      "run_type": "best_mix_deploy",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "2025-12-09 11:00:00",
+        "raw_end": "2026-03-02 11:30:00",
+        "pair_start": "2026-02-03 10:15:00",
+        "pair_end": "2026-03-02 11:00:00"
+      },
+      "split_window": {
+        "train_start": "2026-02-03 10:15:00",
+        "train_end": "2026-02-24 10:45:00",
+        "val_start": "2026-02-24 10:45:00",
+        "val_end": "2026-02-26 10:30:00",
+        "test_start": "2026-02-26 10:30:00",
+        "test_end": "2026-03-02 11:00:00"
+      },
+      "rows": {
+        "raw": 168778,
+        "features": 102056,
+        "pair": 39732,
+        "train": 23839,
+        "val": 7946,
+        "test": 7947
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 0.69,
+        "known_gap_hours": 0.69,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 0.0,
+        "severity": "none"
+      },
+      "notes": [
+        "trained_heads=direction,spike"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:41:23",
+      "updated_at": "2026-03-02T11:41:23"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_114208",
+      "run_type": "metadata_backfill",
+      "segment": "INTRADAY_STOCKS_15M",
+      "source": "INTRADAY",
+      "feature_mode": "full",
+      "feature_count": 96,
+      "time_col": "ts",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-02-16 14:30:00",
+        "pair_start": "",
+        "pair_end": "2026-02-16 14:30:00"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2026-02-04 14:30:00",
+        "val_start": "2026-02-04 14:30:01",
+        "val_end": "2026-02-16 14:30:00",
+        "test_start": "2026-02-16 14:30:01",
+        "test_end": "2026-02-16 14:30:00"
+      },
+      "rows": {
+        "raw": 168778,
+        "features": 102056,
+        "pair": 39732,
+        "train": 23839,
+        "val": 7946,
+        "test": 7947
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 333.203,
+        "known_gap_hours": 333.203,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 13.767,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:42:09",
+      "updated_at": "2026-03-02T11:42:09"
+    }
+  ],
+  "feature_columns": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/feature_columns.pkl",
+  "head_feature_columns": {
+    "direction": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/feature_columns_direction.pkl",
+    "spike": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/feature_columns_spike.pkl",
+    "gain": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/feature_columns_gain.pkl",
+    "stop": "models/ultra_hybrid_shadow/intraday_stocks_15m_signal_capture/feature_columns_stop.pkl"
+  },
+  "shadow_report": {
+    "baseline_metrics": {
+      "direction_balanced_accuracy": 0.6104739894475211,
+      "direction_f1": 0.6163723916532905,
+      "direction_recall": 0.676056338028169,
+      "direction_precision": 0.5663716814159292,
+      "spike_balanced_accuracy": 0.6088526983487716,
+      "spike_f1": 0.5120593692022264,
+      "spike_recall": 0.7225130890052356,
+      "spike_precision": 0.39655172413793105,
+      "class_score": 0.5936092716283663,
+      "gain_rmse": 3.536907911300659,
+      "gain_mae": 2.594475507736206,
+      "stop_rmse": 3.4837911128997803,
+      "stop_mae": 2.550903081893921,
+      "combined_rmse": 7.0206990242004395,
+      "combined_mae": 5.145378589630127,
+      "signal_rate": 0.4925864909390445,
+      "no_signal_flag": false,
+      "big_move_threshold_abs_ret_pct": 6.366620063781738,
+      "big_move_capture_spike_recall": 0.45901639344262296,
+      "big_move_direction_hit_rate": 0.7704918032786885
+    },
+    "challenger_metrics": {
+      "direction_balanced_accuracy": 0.5254818383988139,
+      "direction_f1": 0.5085324232081911,
+      "direction_recall": 0.5246478873239436,
+      "direction_precision": 0.49337748344370863,
+      "spike_balanced_accuracy": 0.5484293193717278,
+      "spike_f1": 0.4444444444444444,
+      "spike_recall": 0.5968586387434555,
+      "spike_precision": 0.35403726708074534,
+      "class_score": 0.5162158134944028,
+      "gain_rmse": 3.702741861343384,
+      "gain_mae": 2.742244243621826,
+      "stop_rmse": 3.6924986839294434,
+      "stop_mae": 2.7448647022247314,
+      "combined_rmse": 7.395240545272827,
+      "combined_mae": 5.487108945846558,
+      "signal_rate": 0.4085667215815486,
+      "no_signal_flag": false,
+      "big_move_threshold_abs_ret_pct": 6.366620063781738,
+      "big_move_capture_spike_recall": 0.4918032786885246,
+      "big_move_direction_hit_rate": 0.639344262295082
+    },
+    "delta_vs_baseline": {
+      "class_score": -0.07739345813396348,
+      "direction_balanced_accuracy": -0.08499215104870717,
+      "direction_recall": -0.15140845070422537,
+      "spike_balanced_accuracy": -0.06042337897704386,
+      "spike_recall": -0.12565445026178013,
+      "signal_rate": -0.08401976935749589,
+      "big_move_capture_spike_recall": 0.03278688524590162,
+      "gain_rmse": 0.1658339500427246,
+      "stop_rmse": 0.20870757102966309,
+      "combined_rmse": 0.3745415210723877
+    },
+    "rmse_improvement_vs_baseline_pct": {
+      "gain": -4.688670279281911,
+      "stop": -5.990817596866264,
+      "combined": -5.33481808266297
+    },
+    "overfitting_risk": {
+      "level": "MEDIUM",
+      "direction_train_minus_val_bal": 0.09919536484739477,
+      "spike_train_minus_val_bal": 0.10534835629912942,
+      "gain_val_minus_train_rmse": 0.3502848148345947,
+      "stop_val_minus_train_rmse": 0.26765894889831543
+    },
+    "training": {
+      "direction": {
+        "threshold": 0.570000410079956,
+        "params_effective": {
+          "n_estimators": 1800,
+          "learning_rate": 0.01,
+          "max_depth": 3,
+          "min_child_weight": 16.0,
+          "subsample": 0.92,
+          "colsample_bytree": 0.82,
+          "reg_alpha": 0.8,
+          "reg_lambda": 4.0,
+          "gamma": 0.2,
+          "objective": "binary:logistic",
+          "eval_metric": "logloss",
+          "n_jobs": 6,
+          "random_state": 42,
+          "tree_method": "hist",
+          "scale_pos_weight": 1.3886422493525712
+        },
+        "train_accuracy": 0.6586385812746844,
+        "train_balanced_accuracy": 0.6612115780358606,
+        "train_f1": 0.6241473396998636,
+        "train_recall": 0.6770255271920089,
+        "val_accuracy": 0.5627129142149272,
+        "val_balanced_accuracy": 0.5620162131884658,
+        "val_threshold_objective_score": 0.5620162131884658,
+        "test_accuracy": 0.5255354200988468,
+        "test_balanced_accuracy": 0.5254818383988139,
+        "test_f1": 0.5085324232081911,
+        "test_recall": 0.5246478873239436,
+        "train_minus_val_balanced_accuracy": 0.09919536484739477
+      },
+      "spike": {
+        "threshold": 0.629999577999115,
+        "params_effective": {
+          "n_estimators": 1800,
+          "learning_rate": 0.01,
+          "max_depth": 3,
+          "min_child_weight": 16.0,
+          "subsample": 0.92,
+          "colsample_bytree": 0.82,
+          "reg_alpha": 0.8,
+          "reg_lambda": 4.0,
+          "gamma": 0.2,
+          "objective": "binary:logistic",
+          "eval_metric": "logloss",
+          "n_jobs": 6,
+          "random_state": 42,
+          "tree_method": "hist",
+          "scale_pos_weight": 3.0127408328154135
+        },
+        "train_accuracy": 0.6973592503678464,
+        "train_balanced_accuracy": 0.6842694731254794,
+        "train_f1": 0.5201375245579568,
+        "train_recall": 0.6581727781230577,
+        "val_accuracy": 0.578507277794983,
+        "val_balanced_accuracy": 0.57892111682635,
+        "val_threshold_objective_score": 0.57892111682635,
+        "test_accuracy": 0.5304777594728172,
+        "test_balanced_accuracy": 0.5484293193717278,
+        "test_f1": 0.4444444444444444,
+        "test_recall": 0.5968586387434555,
+        "train_minus_val_balanced_accuracy": 0.10534835629912942
+      },
+      "gain": {
+        "params_effective": {
+          "n_estimators": 1800,
+          "learning_rate": 0.01,
+          "max_depth": 3,
+          "min_child_weight": 16.0,
+          "subsample": 0.92,
+          "colsample_bytree": 0.82,
+          "reg_alpha": 0.8,
+          "reg_lambda": 4.0,
+          "gamma": 0.2,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "n_jobs": 6,
+          "random_state": 42,
+          "tree_method": "hist"
+        },
+        "train_rmse": 2.669232130050659,
+        "val_rmse": 3.019516944885254,
+        "test_rmse": 3.702741861343384,
+        "train_mae": 1.8226747512817383,
+        "val_mae": 1.8822880983352661,
+        "test_mae": 2.742244243621826,
+        "val_minus_train_rmse": 0.3502848148345947
+      },
+      "stop": {
+        "params_effective": {
+          "n_estimators": 1800,
+          "learning_rate": 0.01,
+          "max_depth": 3,
+          "min_child_weight": 16.0,
+          "subsample": 0.92,
+          "colsample_bytree": 0.82,
+          "reg_alpha": 0.8,
+          "reg_lambda": 4.0,
+          "gamma": 0.2,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "n_jobs": 6,
+          "random_state": 42,
+          "tree_method": "hist"
+        },
+        "train_rmse": 2.5754823684692383,
+        "val_rmse": 2.8431413173675537,
+        "test_rmse": 3.6924986839294434,
+        "train_mae": 1.7989907264709473,
+        "val_mae": 1.852541208267212,
+        "test_mae": 2.7448647022247314,
+        "val_minus_train_rmse": 0.26765894889831543
+      }
+    },
+    "candidate": {
+      "name": "capture_weighted_lowlr",
+      "params": {
+        "n_estimators": 1800,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 16.0,
+        "subsample": 0.92,
+        "colsample_bytree": 0.82,
+        "reg_alpha": 0.8,
+        "reg_lambda": 4.0,
+        "gamma": 0.2
+      },
+      "weighted": true,
+      "prune_info": {
+        "enabled": true,
+        "threshold": 0.015,
+        "keep_count": 14,
+        "drop_count": 134,
+        "fallback_used": false,
+        "top_ranked": [
+          [
+            "pe_sma_30",
+            0.03276
+          ],
+          [
+            "ce_moneyness",
+            0.02315
+          ],
+          [
+            "ce_ce_otm_divergence",
+            0.02283
+          ],
+          [
+            "pe_sma_21",
+            0.02081
+          ],
+          [
+            "pe_moneyness",
+            0.020345
+          ],
+          [
+            "ce_intraday_volatility_15m",
+            0.020292
+          ],
+          [
+            "ce_implied_leverage",
+            0.018699
+          ],
+          [
+            "ce_signal_range_pct",
+            0.016433
+          ],
+          [
+            "ce_gap_open_prev_close_dir",
+            0.016366
+          ],
+          [
+            "ce_time_to_expiry_norm",
+            0.016239
+          ],
+          [
+            "ce_timing_pre5_flow_z",
+            0.016228
+          ],
+          [
+            "ce_strike_underlying_ratio",
+            0.015964
+          ],
+          [
+            "pe_strike_underlying_ratio",
+            0.015691
+          ],
+          [
+            "ce_close_vs_range",
+            0.015644
+          ],
+          [
+            "pe_timing_pre5_flow_z",
+            0.014925
+          ],
+          [
+            "pe_time_to_expiry_norm",
+            0.014585
+          ],
+          [
+            "pe_intraday_volatility",
+            0.01447
+          ],
+          [
+            "ce_close_vwap_gap_15m",
+            0.014399
+          ],
+          [
+            "pe_trend_strength_30",
+            0.014085
+          ],
+          [
+            "pe_sma_9",
+            0.013671
+          ]
+        ]
+      }
+    }
+  }
+}

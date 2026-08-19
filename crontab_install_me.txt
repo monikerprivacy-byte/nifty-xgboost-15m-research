@@ -1,0 +1,4 @@
+@reboot /Users/shakti/shakti_project/ops_scripts/shakti_autostart_runtime.sh
+0 8 * * 1-5 /Users/shakti/shakti_project/ops_scripts/shakti_autostart_runtime.sh
+*/5 * * * * /Users/shakti/shakti_project/ops_scripts/shakti_loop_watchdog.sh
+0 * * * * find /var/folders -maxdepth 4 -name 'duckdb_ro_snap_*' -type d -mmin +60 -exec rm -rf {} + 2>/dev/null

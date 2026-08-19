@@ -1,0 +1,47 @@
+{
+  "version": "v2.1",
+  "enabled": true,
+  "mode": "weighted_soft_macro_v2_1",
+  "source_report": "logs/sandbox_parquet_macro_15m_eod_research_test_latest.json",
+  "source_report_generated_at": "2026-03-07T21:49:59",
+  "universe": [
+    "NIFTY",
+    "BANKNIFTY",
+    "AXISBANK",
+    "ICICIBANK",
+    "HDFCBANK",
+    "SBIN",
+    "RELIANCE",
+    "BAJFINANCE",
+    "BHARTIARTL",
+    "KOTAKBANK"
+  ],
+  "predictor_overrides": {
+    "score_threshold": 0.6606007122228781
+  },
+  "adaptive_score_threshold": {
+    "enabled": true,
+    "signal_rate_floor": 0.06276747822202368,
+    "signal_rate_cap": 0.13291936564663837,
+    "warmup_rows": 24,
+    "score_step_up": 0.015,
+    "score_step_down": 0.01,
+    "max_upshift": 0.12,
+    "max_downshift": 0.06
+  },
+  "hard_signal_cap": {
+    "enabled": true,
+    "warmup_rows": 40,
+    "signal_rate_cap": 0.13291936564663837,
+    "allow_if_blast_probability_gte": 0.92,
+    "allow_if_direction_probability_gte": 0.82
+  },
+  "noise_guard_reference": {
+    "adaptive_noise_rate_cap": 0.12354204447838121
+  },
+  "notes": [
+    "Applied only to shadow challenger runtime.",
+    "Base production model remains STANDARD and untouched.",
+    "Derived from macro_weighted_v2_1 selected params."
+  ]
+}

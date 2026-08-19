@@ -1,0 +1,1404 @@
+{
+  "segment": "EOD_INDEX",
+  "source": "EOD",
+  "symbols": [
+    "NIFTY",
+    "BANKNIFTY"
+  ],
+  "forward_bars": 2,
+  "split": {
+    "train_end": "2025-11-19",
+    "val_end": "2026-01-06"
+  },
+  "rows": {
+    "raw": 381414,
+    "features": 24202,
+    "pair": 9172,
+    "train": 5503,
+    "val": 1834,
+    "test": 1835
+  },
+  "objective": "maximize_raw_accuracy",
+  "feature_pruning": {
+    "start": 88,
+    "drop": 20,
+    "kept": 68,
+    "dropped_features": [
+      "ce_sma_30",
+      "ce_atr_normalized",
+      "ce_iv_rank_ce",
+      "ce_iv_rank_pe",
+      "ce_iv_skew",
+      "ce_pe_atm_corr_5",
+      "ce_pe_otm_divergence",
+      "ce_underlying_volatility_5",
+      "ce_implied_leverage",
+      "pe_sma_30",
+      "pe_atr_normalized",
+      "pe_iv_rank_ce",
+      "pe_iv_rank_pe",
+      "pe_iv_skew",
+      "pe_ce_atm_corr_5",
+      "pe_ce_otm_divergence",
+      "pe_underlying_volatility_5",
+      "ce_volume_spike",
+      "pe_oi_ma_ratio_3",
+      "pe_volume_price_trend"
+    ]
+  },
+  "best": {
+    "params": {
+      "n_estimators": 1080,
+      "learning_rate": 0.0115,
+      "max_depth": 4,
+      "min_child_weight": 11,
+      "subsample": 0.9,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 3.0,
+      "gamma": 0.1,
+      "early_stopping_rounds": 80
+    },
+    "threshold": 0.3499999940395355,
+    "val_accuracy": 0.1406761177753544,
+    "val_threshold_objective_score": 0.5,
+    "threshold_objective": "balanced_accuracy",
+    "test_accuracy": 0.088283378746594,
+    "test_balanced_accuracy": 0.5,
+    "pos_train": 0.12811193894239506,
+    "pos_test": 0.088283378746594
+  },
+  "top5_trials": [
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6800000000000004,
+      "val_accuracy": 0.7030201342281879,
+      "test_accuracy": 0.6763754045307443,
+      "test_balanced_accuracy": 0.6579695380563158
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.7024608501118568,
+      "test_accuracy": 0.6755663430420712,
+      "test_balanced_accuracy": 0.6591136424218591
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6800000000000004,
+      "val_accuracy": 0.7013422818791947,
+      "test_accuracy": 0.6771844660194175,
+      "test_balanced_accuracy": 0.6594382671899371
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6000000000000003,
+      "val_accuracy": 0.7007829977628636,
+      "test_accuracy": 0.7119741100323624,
+      "test_balanced_accuracy": 0.7061908318575663
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6000000000000003,
+      "val_accuracy": 0.7007829977628636,
+      "test_accuracy": 0.7119741100323624,
+      "test_balanced_accuracy": 0.7061908318575663
+    }
+  ],
+  "all_trials": [
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6000000000000003,
+      "val_accuracy": 0.7007829977628636,
+      "test_accuracy": 0.7119741100323624,
+      "test_balanced_accuracy": 0.7061908318575663
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6500000000000004,
+      "val_accuracy": 0.6996644295302014,
+      "test_accuracy": 0.6877022653721683,
+      "test_balanced_accuracy": 0.6725802918455841
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6000000000000003,
+      "val_accuracy": 0.7007829977628636,
+      "test_accuracy": 0.7119741100323624,
+      "test_balanced_accuracy": 0.7061908318575663
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6500000000000004,
+      "val_accuracy": 0.6996644295302014,
+      "test_accuracy": 0.6877022653721683,
+      "test_balanced_accuracy": 0.6725802918455841
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6000000000000003,
+      "val_accuracy": 0.7007829977628636,
+      "test_accuracy": 0.7119741100323624,
+      "test_balanced_accuracy": 0.7061908318575663
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6500000000000004,
+      "val_accuracy": 0.6996644295302014,
+      "test_accuracy": 0.6877022653721683,
+      "test_balanced_accuracy": 0.6725802918455841
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6600000000000004,
+      "val_accuracy": 0.6929530201342282,
+      "test_accuracy": 0.6885113268608414,
+      "test_balanced_accuracy": 0.6724522893963827
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6946308724832215,
+      "test_accuracy": 0.691747572815534,
+      "test_balanced_accuracy": 0.6741176408488806
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6929530201342282,
+      "test_accuracy": 0.686084142394822,
+      "test_balanced_accuracy": 0.6680461019955186
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6951901565995525,
+      "test_accuracy": 0.6941747572815534,
+      "test_balanced_accuracy": 0.6762013095838205
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6940715883668904,
+      "test_accuracy": 0.6852750809061489,
+      "test_balanced_accuracy": 0.6670128451117581
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6968680089485458,
+      "test_accuracy": 0.6957928802588996,
+      "test_balanced_accuracy": 0.6779775085181011
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6800000000000004,
+      "val_accuracy": 0.7030201342281879,
+      "test_accuracy": 0.6763754045307443,
+      "test_balanced_accuracy": 0.6579695380563158
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.1,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6900000000000004,
+      "val_accuracy": 0.6940715883668904,
+      "test_accuracy": 0.6828478964401294,
+      "test_balanced_accuracy": 0.6639130744604762
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6800000000000004,
+      "val_accuracy": 0.7013422818791947,
+      "test_accuracy": 0.6771844660194175,
+      "test_balanced_accuracy": 0.6594382671899371
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.2,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6800000000000004,
+      "val_accuracy": 0.6968680089485458,
+      "test_accuracy": 0.6877022653721683,
+      "test_balanced_accuracy": 0.6704029305962803
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.01,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.7024608501118568,
+      "test_accuracy": 0.6755663430420712,
+      "test_balanced_accuracy": 0.6591136424218591
+    },
+    {
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.02,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0,
+        "gamma": 0.5,
+        "early_stopping_rounds": 80
+      },
+      "threshold": 0.6700000000000004,
+      "val_accuracy": 0.6985458612975392,
+      "test_accuracy": 0.6925566343042071,
+      "test_balanced_accuracy": 0.676747629315464
+    }
+  ],
+  "artifacts": {
+    "direction_model": "models/ultra_hybrid/eod_index/direction_model.json",
+    "feature_columns": "models/ultra_hybrid/eod_index/feature_columns.pkl"
+  },
+  "generated_at": "2026-05-26T19:47:17.543464",
+  "heads": {
+    "gain": "models/ultra_hybrid/eod_index/gain_model.json",
+    "stop": "models/ultra_hybrid/eod_index/stop_model.json",
+    "spike": "models/ultra_hybrid/eod_index/spike_model.json",
+    "direction": "models/ultra_hybrid/eod_index/direction_model.json"
+  },
+  "head_metrics": {
+    "gain_rmse": 14.112271308898926,
+    "gain_mae": 9.999224662780762,
+    "stop_rmse": 6.0131354331970215,
+    "stop_mae": 5.202375888824463,
+    "spike_accuracy": 0.05885558583106267,
+    "spike_balanced_accuracy": 0.5,
+    "spike_label_min_return_pct": 1.2,
+    "spike_threshold": 0.20000000298023224,
+    "spike_threshold_objective": "balanced_accuracy",
+    "spike_val_threshold_objective_score": 0.5
+  },
+  "segment_thresholds": {
+    "direction": 0.3499999940395355,
+    "spike": 0.20000000298023224
+  },
+  "updated_at": "2026-05-26T19:47:17.543553",
+  "training_context": {
+    "schema_version": "v1",
+    "run_id": "fresh_retrain_20260526_194715",
+    "run_type": "fresh_retrain",
+    "segment": "EOD_INDEX",
+    "source": "EOD",
+    "feature_mode": "full",
+    "feature_count": 48,
+    "time_col": "date",
+    "data_window": {
+      "raw_start": "2025-03-03 00:00:00",
+      "raw_end": "2026-05-21 00:00:00",
+      "pair_start": "2025-03-10 00:00:00",
+      "pair_end": "2026-05-19 00:00:00"
+    },
+    "split_window": {
+      "train_start": "2025-03-10 00:00:00",
+      "train_end": "2025-11-17 00:00:00",
+      "val_start": "2025-11-17 00:00:00",
+      "val_end": "2026-01-05 00:00:00",
+      "test_start": "2026-01-05 00:00:00",
+      "test_end": "2026-05-19 00:00:00"
+    },
+    "rows": {
+      "raw": 381414,
+      "features": 24202,
+      "pair": 9172,
+      "train": 5503,
+      "val": 1834,
+      "test": 1835
+    },
+    "checks": {
+      "time_order_ok": true,
+      "split_no_overlap": true,
+      "leakage_suspected": false,
+      "leakage_reasons": []
+    },
+    "flags": {
+      "net_issue": false,
+      "eod_only_training": false,
+      "intraday_only_training": false,
+      "mode_mismatch": false,
+      "stale_train_gap": true,
+      "leakage_suspected": false
+    },
+    "quality": {
+      "train_data_age_hours": 187.788,
+      "known_gap_hours": 187.788,
+      "stale_threshold_hours": 168.0,
+      "network_issue_flag": false
+    },
+    "penalty_recommendation": {
+      "suggested_penalty_pct": 1.649,
+      "severity": "low"
+    },
+    "notes": [
+      "full_head_retrain",
+      "train_data_age_gt_168h"
+    ],
+    "env_snapshot": {
+      "duckdb_version": "1.1.3",
+      "python_version": "3.10.11",
+      "platform": "macOS-26.4.1-arm64-arm-64bit"
+    },
+    "created_at": "2026-05-26T19:47:17",
+    "updated_at": "2026-05-26T19:47:17"
+  },
+  "training_context_history": [
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_230205",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "full",
+      "feature_count": 60,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 268290,
+        "features": 22524,
+        "pair": 8552,
+        "train": 5131,
+        "val": 1710,
+        "test": 1711
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 1319.035,
+        "known_gap_hours": 1319.035,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 55.0,
+        "severity": "high"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "split_overlap_or_touch",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:02:05",
+      "updated_at": "2026-03-01T23:02:05"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_230436",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "full",
+      "feature_count": 60,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 268290,
+        "features": 22524,
+        "pair": 8552,
+        "train": 5131,
+        "val": 1710,
+        "test": 1711
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1319.077,
+        "known_gap_hours": 1319.077,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:04:36",
+      "updated_at": "2026-03-01T23:04:36"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260301_231553",
+      "run_type": "best_mix_deploy",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 53,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "2025-03-03 00:00:00",
+        "raw_end": "2026-02-27 00:00:00",
+        "pair_start": "2025-03-10 00:00:00",
+        "pair_end": "2026-02-25 00:00:00"
+      },
+      "split_window": {
+        "train_start": "2025-03-10 00:00:00",
+        "train_end": "2025-11-07 00:00:00",
+        "val_start": "2025-11-07 00:00:00",
+        "val_end": "2025-12-23 00:00:00",
+        "test_start": "2025-12-23 00:00:00",
+        "test_end": "2026-02-25 00:00:00"
+      },
+      "rows": {
+        "raw": 268290,
+        "features": 22524,
+        "pair": 8552,
+        "train": 5131,
+        "val": 1710,
+        "test": 1711
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 119.272,
+        "known_gap_hours": 119.272,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 35.0,
+        "severity": "high"
+      },
+      "notes": [
+        "trained_heads=direction,spike,gain,stop",
+        "split_overlap_or_touch"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:16:20",
+      "updated_at": "2026-03-01T23:16:20"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260301_235542",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 53,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 268290,
+        "features": 22524,
+        "pair": 8552,
+        "train": 5131,
+        "val": 1710,
+        "test": 1711
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1319.929,
+        "known_gap_hours": 1319.929,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-01T23:55:42",
+      "updated_at": "2026-03-01T23:55:42"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260302_001526",
+      "run_type": "best_mix_deploy",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 47,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "2025-03-03 00:00:00",
+        "raw_end": "2026-02-27 00:00:00",
+        "pair_start": "2025-03-10 00:00:00",
+        "pair_end": "2026-02-25 00:00:00"
+      },
+      "split_window": {
+        "train_start": "2025-03-10 00:00:00",
+        "train_end": "2025-11-07 00:00:00",
+        "val_start": "2025-11-07 00:00:00",
+        "val_end": "2025-12-23 00:00:00",
+        "test_start": "2025-12-23 00:00:00",
+        "test_end": "2026-02-25 00:00:00"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 120.265,
+        "known_gap_hours": 120.265,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 35.0,
+        "severity": "high"
+      },
+      "notes": [
+        "trained_heads=direction,spike,gain,stop",
+        "split_overlap_or_touch"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T00:15:52",
+      "updated_at": "2026-03-02T00:15:52"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260302_090526",
+      "run_type": "best_mix_deploy_partial",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 41,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "2025-03-03 00:00:00",
+        "raw_end": "2026-02-27 00:00:00",
+        "pair_start": "2025-03-10 00:00:00",
+        "pair_end": "2026-02-25 00:00:00"
+      },
+      "split_window": {
+        "train_start": "2025-03-10 00:00:00",
+        "train_end": "2025-11-07 00:00:00",
+        "val_start": "2025-11-07 00:00:00",
+        "val_end": "2025-12-23 00:00:00",
+        "test_start": "2025-12-23 00:00:00",
+        "test_end": "2026-02-25 00:00:00"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": false,
+        "leakage_suspected": true,
+        "leakage_reasons": [
+          "split_overlap_or_touch"
+        ]
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": true
+      },
+      "quality": {
+        "train_data_age_hours": 129.094,
+        "known_gap_hours": 129.094,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 35.0,
+        "severity": "high"
+      },
+      "notes": [
+        "trained_heads=direction,spike,gain,stop",
+        "split_overlap_or_touch"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T09:05:39",
+      "updated_at": "2026-03-02T09:05:39"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_092139",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 41,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1329.361,
+        "known_gap_hours": 1329.361,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T09:21:39",
+      "updated_at": "2026-03-02T09:21:39"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_092246",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 41,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1329.38,
+        "known_gap_hours": 1329.38,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T09:22:46",
+      "updated_at": "2026-03-02T09:22:46"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_114049",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 41,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1331.681,
+        "known_gap_hours": 1331.681,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:40:49",
+      "updated_at": "2026-03-02T11:40:49"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "best_mix_20260302_114051",
+      "run_type": "best_mix_deploy",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 35,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "2025-03-03 00:00:00",
+        "raw_end": "2026-02-27 00:00:00",
+        "pair_start": "2025-03-10 00:00:00",
+        "pair_end": "2026-02-25 00:00:00"
+      },
+      "split_window": {
+        "train_start": "2025-03-10 00:00:00",
+        "train_end": "2025-11-07 00:00:00",
+        "val_start": "2025-11-07 00:00:00",
+        "val_end": "2025-12-23 00:00:00",
+        "test_start": "2025-12-23 00:00:00",
+        "test_end": "2026-02-25 00:00:00"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": false,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 131.693,
+        "known_gap_hours": 131.693,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 0.0,
+        "severity": "none"
+      },
+      "notes": [
+        "trained_heads=direction,spike,gain,stop"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:41:35",
+      "updated_at": "2026-03-02T11:41:35"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "metadata_backfill_20260302_114208",
+      "run_type": "metadata_backfill",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "pruned",
+      "feature_count": 35,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "",
+        "raw_end": "2026-01-06",
+        "pair_start": "",
+        "pair_end": "2026-01-06"
+      },
+      "split_window": {
+        "train_start": "",
+        "train_end": "2025-11-19",
+        "val_start": "2025-11-19 00:00:01",
+        "val_end": "2026-01-06",
+        "test_start": "2026-01-06 00:00:01",
+        "test_end": "2026-01-06"
+      },
+      "rows": {
+        "raw": 280710,
+        "features": 22560,
+        "pair": 8581,
+        "train": 5148,
+        "val": 1716,
+        "test": 1717
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 1331.702,
+        "known_gap_hours": 1331.702,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 20.0,
+        "severity": "medium"
+      },
+      "notes": [
+        "context_backfilled_from_existing_meta",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.12.3",
+        "platform": "macOS-26.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-03-02T11:42:08",
+      "updated_at": "2026-03-02T11:42:08"
+    },
+    {
+      "schema_version": "v1",
+      "run_id": "fresh_retrain_20260526_194715",
+      "run_type": "fresh_retrain",
+      "segment": "EOD_INDEX",
+      "source": "EOD",
+      "feature_mode": "full",
+      "feature_count": 48,
+      "time_col": "date",
+      "data_window": {
+        "raw_start": "2025-03-03 00:00:00",
+        "raw_end": "2026-05-21 00:00:00",
+        "pair_start": "2025-03-10 00:00:00",
+        "pair_end": "2026-05-19 00:00:00"
+      },
+      "split_window": {
+        "train_start": "2025-03-10 00:00:00",
+        "train_end": "2025-11-17 00:00:00",
+        "val_start": "2025-11-17 00:00:00",
+        "val_end": "2026-01-05 00:00:00",
+        "test_start": "2026-01-05 00:00:00",
+        "test_end": "2026-05-19 00:00:00"
+      },
+      "rows": {
+        "raw": 381414,
+        "features": 24202,
+        "pair": 9172,
+        "train": 5503,
+        "val": 1834,
+        "test": 1835
+      },
+      "checks": {
+        "time_order_ok": true,
+        "split_no_overlap": true,
+        "leakage_suspected": false,
+        "leakage_reasons": []
+      },
+      "flags": {
+        "net_issue": false,
+        "eod_only_training": false,
+        "intraday_only_training": false,
+        "mode_mismatch": false,
+        "stale_train_gap": true,
+        "leakage_suspected": false
+      },
+      "quality": {
+        "train_data_age_hours": 187.788,
+        "known_gap_hours": 187.788,
+        "stale_threshold_hours": 168.0,
+        "network_issue_flag": false
+      },
+      "penalty_recommendation": {
+        "suggested_penalty_pct": 1.649,
+        "severity": "low"
+      },
+      "notes": [
+        "full_head_retrain",
+        "train_data_age_gt_168h"
+      ],
+      "env_snapshot": {
+        "duckdb_version": "1.1.3",
+        "python_version": "3.10.11",
+        "platform": "macOS-26.4.1-arm64-arm-64bit"
+      },
+      "created_at": "2026-05-26T19:47:17",
+      "updated_at": "2026-05-26T19:47:17"
+    }
+  ],
+  "head_feature_columns": {
+    "direction": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+    "spike": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+    "gain": "models/ultra_hybrid/eod_index/feature_columns.pkl",
+    "stop": "models/ultra_hybrid/eod_index/feature_columns.pkl"
+  }
+}
